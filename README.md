@@ -31,4 +31,16 @@ _(fylls på automatiskt)_
 
 ### Anteckningar per ämne
 
-_(fylls på automatiskt)_
+#### claude/
+- [Claude Approvals – skalad kodgranskning](claude/2026-12-10-claude-approvals-kodgranskning.md) (2026-12-10)
+- [Unhobbling agent harnesses – 9 antimönster](claude/2026-12-10-unhobbling-agent-harnesses.md) (2026-12-10)
+- [Workload Authorization Grant (WAG)](claude/2026-12-10-workload-authorization-grant.md) (2026-12-10)
+
+#### ai/
+- [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
+- [Ticketsystem för agenter](ai/2026-12-10-ticketsystem-for-agenter.md) (2026-12-10)
+- [AI engineering i produktion (Neo Kim)](ai/2026-12-10-ai-engineering-koncept-produktion.md) (2026-12-10)
+
+### Dagbok
+
+- [2026-12-10](dagbok/2026-12-10.md)
