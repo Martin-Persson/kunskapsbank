@@ -35,11 +35,25 @@ _(fylls på automatiskt)_
 - [Claude Approvals – skalad kodgranskning](claude/2026-12-10-claude-approvals-kodgranskning.md) (2026-12-10)
 - [Unhobbling agent harnesses – 9 antimönster](claude/2026-12-10-unhobbling-agent-harnesses.md) (2026-12-10)
 - [Workload Authorization Grant (WAG)](claude/2026-12-10-workload-authorization-grant.md) (2026-12-10)
+- [Tre eror av MCP](claude/2026-12-10-tre-eror-av-mcp.md) (2026-12-10)
+- [Claude Explore](claude/2026-12-10-claude-explore.md) (2026-12-10)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
 - [Ticketsystem för agenter](ai/2026-12-10-ticketsystem-for-agenter.md) (2026-12-10)
 - [AI engineering i produktion (Neo Kim)](ai/2026-12-10-ai-engineering-koncept-produktion.md) (2026-12-10)
+- [Leverantörsneutral AI-harness (CNCF)](ai/2026-12-10-leverantorsneutral-ai-harness.md) (2026-12-10)
+- [Läser AI-agenter llms.txt?](ai/2026-12-10-laser-ai-agenter-llms-txt.md) (2026-12-10)
+
+#### utveckling/
+- [React-ramverk: overhead, Next.js App Router](utveckling/2026-12-10-react-ramverk-overhead-nextjs.md) (2026-12-10)
+
+#### testning/
+- [Formella metoder + property-based testing](testning/2026-12-10-formella-metoder-property-based-testing.md) (2026-12-10)
+
+#### devops/
+- [Egna linters, auto-fix-bot och auto-merge](devops/2026-12-10-egna-linters-och-auto-merge.md) (2026-12-10)
+- [Cloudflare cf CLI för agenter](devops/2026-12-10-cloudflare-cf-cli-for-agenter.md) (2026-12-10)
 
 ### Dagbok
 
