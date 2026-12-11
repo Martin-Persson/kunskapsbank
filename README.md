@@ -38,6 +38,7 @@ _(fylls på automatiskt)_
 - [Tre eror av MCP](claude/2026-12-10-tre-eror-av-mcp.md) (2026-12-10)
 - [Claude Explore](claude/2026-12-10-claude-explore.md) (2026-12-10)
 - [Cloudflares security-audit-skill](claude/2026-12-11-cloudflare-security-audit-skill.md) (2026-12-11)
+- [tldraw MCP och webbläsaren](claude/2026-12-11-tldraw-mcp-och-webblasaren.md) (2026-12-11)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
