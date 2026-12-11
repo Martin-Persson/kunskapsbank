@@ -37,6 +37,7 @@ _(fylls på automatiskt)_
 - [Workload Authorization Grant (WAG)](claude/2026-12-10-workload-authorization-grant.md) (2026-12-10)
 - [Tre eror av MCP](claude/2026-12-10-tre-eror-av-mcp.md) (2026-12-10)
 - [Claude Explore](claude/2026-12-10-claude-explore.md) (2026-12-10)
+- [Cloudflares security-audit-skill](claude/2026-12-11-cloudflare-security-audit-skill.md) (2026-12-11)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
@@ -47,14 +48,26 @@ _(fylls på automatiskt)_
 
 #### utveckling/
 - [React-ramverk: overhead, Next.js App Router](utveckling/2026-12-10-react-ramverk-overhead-nextjs.md) (2026-12-10)
+- [Next.js: 'use cache' vs 'use cache: remote'](utveckling/2026-12-11-nextjs-use-cache-remote.md) (2026-12-11)
 
 #### testning/
 - [Formella metoder + property-based testing](testning/2026-12-10-formella-metoder-property-based-testing.md) (2026-12-10)
+- [Tester som data (Fowler/Vaccari)](testning/2026-12-11-tester-som-data.md) (2026-12-11)
+- [Ephyra – agentisk property-based testing](testning/2026-12-11-ephyra-agentisk-property-based-testing.md) (2026-12-11)
+
+#### systemdesign/
+- [Cloudflare Artifacts – Git för agenter](systemdesign/2026-12-11-cloudflare-artifacts-git-for-agenter.md) (2026-12-11)
+- [80/20 i systemdesign – heuristiker](systemdesign/2026-12-11-systemdesign-80-20-heuristiker.md) (2026-12-11)
 
 #### devops/
 - [Egna linters, auto-fix-bot och auto-merge](devops/2026-12-10-egna-linters-och-auto-merge.md) (2026-12-10)
 - [Cloudflare cf CLI för agenter](devops/2026-12-10-cloudflare-cf-cli-for-agenter.md) (2026-12-10)
+- [Uber validerar failover med Muttloader](devops/2026-12-11-uber-failover-validering-muttloader.md) (2026-12-11)
+
+#### arbetssatt/
+- [Build trap – Melissa Perri (Refactoring)](arbetssatt/2026-12-11-build-trap-melissa-perri.md) (2026-12-11)
 
 ### Dagbok
 
+- [2026-12-11](dagbok/2026-12-11.md)
 - [2026-12-10](dagbok/2026-12-10.md)

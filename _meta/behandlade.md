@@ -3,6 +3,15 @@
 En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 
 
+<010001a265a2faee-c11aa7c5-030b-4620-a94a-8fadfde01980-000000@email.amazonses.com> | 2026-12-11 | TLDR AI | SpaceX Colossus 3, Anthropic R&D accelerates, Gemini Transcribe 1
+<010001a2652611ee-e9872dba-99fb-439a-bd99-377b87fe0231-000000@email.amazonses.com> | 2026-12-11 | TLDR Dev | AI's acceleration, React Native, MiniMax Code
+<010001a2651e8273-a1469135-0747-4cc4-9089-6e8a6119e7d8-000000@email.amazonses.com> | 2026-12-11 | TLDR DevOps | 40M Git Repos, Failover Drills, AI Security Audits
+<20261211104529.3.d1c219cebe1fffa3@mg1.substack.com> | 2026-12-11 | Refactoring | How to Escape the Build Trap – Melissa Perri
+<20261211102045.3.9037d8ce98781e27.90by9igx@mg-d0.substack.com> | 2026-12-11 | System Design Newsletter | The 80/20 of System Design
+<GWQ9rHIUShuzBbWbFH2Axw@geopod-ismtpd-96> | 2026-12-11 | Forward Future | NVIDIA's plan to curb chip smuggling
+<20261211145930.3.2406fffd481bf328@mg-d1.substack.com> | 2026-12-11 | The Business Engineer | What I've Been Building Since 2014 (säljmejl)
+<6b1b30e898ce1_11a430810678b@162.55.172.140-35254315562a.mail> | 2026-12-10 | Leadership in Tech | Välkomstmejl (överhoppat)
+<6b1b30b84989e_11827601064a4@162.55.172.140-35254315562a.mail> | 2026-12-10 | Leadership in Tech | Bekräfta prenumeration (överhoppat)
 <010001a2607c2312-28c9c315-d469-4ce8-868b-7eb2e91f748b-000000@email.amazonses.com> | 2026-12-10 | TLDR AI | Claude Explore, Midjourney v9, Gemini agents
 <010001a25ff9f33f-49922c66-666a-4d8f-ba37-934540f338e5-000000@email.amazonses.com> | 2026-12-10 | TLDR Dev | State of Production AI 2026, React Native 0.89
 <010f01a2608a3c63-b69c5e8d-c14e-4700-83c7-a57ce995309b-000000@us-east-2.amazonses.com> | 2026-12-10 | AlphaSignal | OpenAI + Mazda: 16 AI agents
