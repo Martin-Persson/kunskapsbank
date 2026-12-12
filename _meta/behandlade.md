@@ -3,6 +3,10 @@
 En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 
 
+<20261212120215.3.ea4b904d3bce7042@mg2.substack.com> | 2026-12-12 | The Business Engineer | This Week in the AI Supercycle: The AI-Industrial Complex
+<20261212102045.3.9037d8ce98781e27.vb4cjqov@mg2.substack.com> | 2026-12-12 | System Design Newsletter | PRIORITY PASS DEADLINE (säljmejl, överhoppat)
+<010f01a26645204b-454d1a8f-4d36-405f-a793-3fb9362cf187-000000@us-east-2.amazonses.com> | 2026-12-11 | AlphaSignal | Claude Duet launches globally in 150+ countries
+<20261209084938.3.6e60dc5659428f77.yd0opdac@mg-d1.substack.com> | 2026-12-09 | The Engineering Manager | Välkomstmejl (överhoppat)
 <010001a265a2faee-c11aa7c5-030b-4620-a94a-8fadfde01980-000000@email.amazonses.com> | 2026-12-11 | TLDR AI | SpaceX Colossus 3, Anthropic R&D accelerates, Gemini Transcribe 1
 <010001a2652611ee-e9872dba-99fb-439a-bd99-377b87fe0231-000000@email.amazonses.com> | 2026-12-11 | TLDR Dev | AI's acceleration, React Native, MiniMax Code
 <010001a2651e8273-a1469135-0747-4cc4-9089-6e8a6119e7d8-000000@email.amazonses.com> | 2026-12-11 | TLDR DevOps | 40M Git Repos, Failover Drills, AI Security Audits

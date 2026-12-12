@@ -39,6 +39,9 @@ _(fylls på automatiskt)_
 - [Claude Explore](claude/2026-12-10-claude-explore.md) (2026-12-10)
 - [Cloudflares security-audit-skill](claude/2026-12-11-cloudflare-security-audit-skill.md) (2026-12-11)
 - [tldraw MCP och webbläsaren](claude/2026-12-11-tldraw-mcp-och-webblasaren.md) (2026-12-11)
+- [Samlad Claude-changelog med filter och RSS](claude/2026-12-12-claude-changelog-rss.md) (2026-12-12)
+- [Nattlig agenttriage med Claude Routines och Sentry MCP](claude/2026-12-12-sentry-claude-routines-agenttriage.md) (2026-12-12)
+- [Claude Duet – proaktiv arbetsagent](claude/2026-12-12-claude-duet.md) (2026-12-12)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
@@ -46,6 +49,8 @@ _(fylls på automatiskt)_
 - [AI engineering i produktion (Neo Kim)](ai/2026-12-10-ai-engineering-koncept-produktion.md) (2026-12-10)
 - [Leverantörsneutral AI-harness (CNCF)](ai/2026-12-10-leverantorsneutral-ai-harness.md) (2026-12-10)
 - [Läser AI-agenter llms.txt?](ai/2026-12-10-laser-ai-agenter-llms-txt.md) (2026-12-10)
+- [MiniMax Code – öppen terminalkodagent](ai/2026-12-12-minimax-code.md) (2026-12-12)
+- [Språkmodeller är mer inställsamma på andra språk](ai/2026-12-12-sykofanti-pa-andra-sprak-an-engelska.md) (2026-12-12)
 
 #### utveckling/
 - [React-ramverk: overhead, Next.js App Router](utveckling/2026-12-10-react-ramverk-overhead-nextjs.md) (2026-12-10)
@@ -70,5 +75,6 @@ _(fylls på automatiskt)_
 
 ### Dagbok
 
+- [2026-12-12](dagbok/2026-12-12.md)
 - [2026-12-11](dagbok/2026-12-11.md)
 - [2026-12-10](dagbok/2026-12-10.md)
