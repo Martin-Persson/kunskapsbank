@@ -55,6 +55,7 @@ _(fylls på automatiskt)_
 #### utveckling/
 - [React-ramverk: overhead, Next.js App Router](utveckling/2026-12-10-react-ramverk-overhead-nextjs.md) (2026-12-10)
 - [Next.js: 'use cache' vs 'use cache: remote'](utveckling/2026-12-11-nextjs-use-cache-remote.md) (2026-12-11)
+- [CSS Wrapped 2026 – 33 nya funktioner i Chrome](utveckling/2026-12-13-css-wrapped-2026.md) (2026-12-13)
 
 #### testning/
 - [Formella metoder + property-based testing](testning/2026-12-10-formella-metoder-property-based-testing.md) (2026-12-10)

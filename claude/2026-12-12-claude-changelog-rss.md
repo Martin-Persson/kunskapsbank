@@ -53,7 +53,7 @@ curl -s https://claude.com/changelog/rss.xml \
 
 ## Begränsningar
 
-- RSS-länken syns på sidan men själva flödet gick inte att hämta i den här körningen (verktyget nekade). Kontrollera att det svarar och om det går att filtrera per produkt innan något byggs på det.
+- RSS-länken syns på sidan men själva flödet gick inte att hämta, varken 12 dec (verktyget nekade) eller vid nytt försök 13 dec (klientfel utan innehåll). Det kan bero på att servern blockerar automatiska hämtningar; testa i en vanlig RSS-läsare. Kontrollera att det svarar och om det går att filtrera per produkt innan något byggs på det.
 - Filter-URL:erna ovan är hämtade från AlphaSignal, inte bekräftade mot sidan.
 - Oklart hur den nya changelogen förhåller sig till Claude Codes egen changelog i docs (`code.claude.com/docs/en/changelog`). Den detaljerade versionslistan för CLI:t ligger troligen kvar där.
 - Bara första sidan lästes; äldre poster är inte genomgångna.
