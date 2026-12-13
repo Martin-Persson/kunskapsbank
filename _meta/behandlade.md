@@ -3,6 +3,7 @@
 En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 
 
+<20261213135930.3.b2d0286b3d967091@mg2.substack.com> | 2026-12-13 | The Business Engineer | The State of the Forward Deployed Engineer
 <20261212120215.3.ea4b904d3bce7042@mg2.substack.com> | 2026-12-12 | The Business Engineer | This Week in the AI Supercycle: The AI-Industrial Complex
 <20261212102045.3.9037d8ce98781e27.vb4cjqov@mg2.substack.com> | 2026-12-12 | System Design Newsletter | PRIORITY PASS DEADLINE (säljmejl, överhoppat)
 <010f01a26645204b-454d1a8f-4d36-405f-a793-3fb9362cf187-000000@us-east-2.amazonses.com> | 2026-12-11 | AlphaSignal | Claude Duet launches globally in 150+ countries

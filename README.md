@@ -53,6 +53,7 @@ Mappar skapas först när de behövs.
 - [Läser AI-agenter llms.txt?](ai/2026-12-10-laser-ai-agenter-llms-txt.md) (2026-12-10)
 - [MiniMax Code – öppen terminalkodagent](ai/2026-12-12-minimax-code.md) (2026-12-12)
 - [Språkmodeller är mer inställsamma på andra språk](ai/2026-12-12-sykofanti-pa-andra-sprak-an-engelska.md) (2026-12-12)
+- [METR: AI-acceleration av Anthropics utveckling](ai/2026-12-13-metr-anthropic-ai-rd-acceleration.md) (2026-12-13)
 
 #### utveckling/
 - [React-ramverk: overhead, Next.js App Router](utveckling/2026-12-10-react-ramverk-overhead-nextjs.md) (2026-12-10)
@@ -75,9 +76,11 @@ Mappar skapas först när de behövs.
 
 #### arbetssatt/
 - [Build trap – Melissa Perri (Refactoring)](arbetssatt/2026-12-11-build-trap-melissa-perri.md) (2026-12-11)
+- [Forward deployed engineer – rollens läge 2026](arbetssatt/2026-12-13-forward-deployed-engineer.md) (2026-12-13)
 
 ### Dagbok
 
+- [2026-12-13](dagbok/2026-12-13.md)
 - [2026-12-12](dagbok/2026-12-12.md)
 - [2026-12-11](dagbok/2026-12-11.md)
 - [2026-12-10](dagbok/2026-12-10.md)
