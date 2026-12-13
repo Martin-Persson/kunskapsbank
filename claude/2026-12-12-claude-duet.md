@@ -59,6 +59,6 @@ Claude Duet är Anthropics proaktiva agent för arbete, en fristående app. Den 
 
 ## Så kan Martin använda det
 
-- **När den når Sverige:** låt Duet ta morgonbriefen (mejl, kalender, Trello-kort i Navigator) och starta Claude Code-sessioner för kort som är redo – ett naturligt nästa steg för /kort-flödet, där Duet blir dirigenten och Claude Code gör kodjobbet.
+- **När den når Sverige:** låt Duet ta morgonbriefen (mejl, kalender, Trello-kort för adon-infotech och adon-crm) och starta Claude Code-sessioner för kort som är redo – ett naturligt nästa steg för /kort-flödet, där Duet blir dirigenten och Claude Code gör kodjobbet.
 - **Redan nu:** idén med *stående regler* går att återanvända i egna Claude Code-flöden – skriv i CLAUDE.md eller i en skill vilka steg som får tas utan fråga (t.ex. köra tester, skapa branch) och vilka som alltid kräver bekräftelse (push till main, migreringar mot MongoDB-produktion).
 - **Behörighetsdesign:** mönstret "fråga med en rekommendation" är bra även för egna agenter: be inte bara om ja/nej, utan föreslå det man tror är rätt.

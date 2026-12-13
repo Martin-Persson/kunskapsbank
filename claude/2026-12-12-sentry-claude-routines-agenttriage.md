@@ -69,6 +69,6 @@ Samma upplägg fungerar med cron + LLM-API eller en GitHub Action; Routines skö
 ## Så kan Martin använda det
 
 - **Mönstret passar exakt den här kunskapsbanken:** en schemalagd Claude-uppgift som läser data via MCP, tar stickprov, kontrollerar mot befintliga poster (här `_meta/behandlade.md`, där Linear-sökning) och bara skriver nytt.
-- **Next.js/Navigator:** om ni har AI-funktioner (t.ex. LLM-anrop i API-routes) – slå på Sentry Agent Tracing i `@sentry/nextjs` och sätt upp en morgonrutin som skapar Trello-kort (i stället för Linear) för nya felmönster. Korten kan sedan köras genom /kort-flödet.
+- **Next.js (adon-infotech, adon-crm):** om ni har AI-funktioner (t.ex. LLM-anrop i API-routes) – slå på Sentry Agent Tracing i `@sentry/nextjs` och sätt upp en morgonrutin som skapar Trello-kort (i stället för Linear) för nya felmönster. Korten kan sedan köras genom /kort-flödet.
 - **Lärdomen om gissade id:n** är direkt användbar i egna verktyg/MCP-servrar: ge agenten exakta identifierare (reponamn, projekt-id, MongoDB-collection) i kontexten i stället för att låta den gissa och försöka igen.
 - **CI-variant:** samma prompt i en nattlig GitHub Action med Claude Code headless om Routines inte passar.

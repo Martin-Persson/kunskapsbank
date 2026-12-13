@@ -32,7 +32,7 @@ relevans: hög              # hög | medel
 Övriga filer:
 
 - `dagbok/ÅÅÅÅ-MM-DD.md` – daglig översikt över lästa nyhetsbrev, sparade anteckningar och vad som hoppades över.
-- `veckor/ÅÅÅÅ-Vnn.md` – veckans topp 5, idéer att testa (Navigator, adon-crm, /kort-flödet) och brus.
+- `veckor/ÅÅÅÅ-Vnn.md` – veckans topp 5, idéer att testa (adon-infotech, adon-crm, /kort-flödet) och brus.
 - `_meta/behandlade.md` – internetMessageId för mejl som redan behandlats. Uppdateras vid varje daglig körning.
 
 ## Regler

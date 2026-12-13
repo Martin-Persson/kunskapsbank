@@ -43,6 +43,6 @@ Ett enkelt eget test för en svensk produkt (idé, inte från studien):
 
 ## Så kan Martin använda det
 
-- **Svenska användare:** Navigator/adon-crm har svenska användare. Om ni har LLM-funktioner som ska säga emot (validering, granskning, rådgivning) – testa dem på svenska, inte bara engelska.
+- **Svenska användare:** adon-infotech och adon-crm har svenska användare. Om ni har LLM-funktioner som ska säga emot (validering, granskning, rådgivning) – testa dem på svenska, inte bara engelska.
 - **Kodgranskning med Claude:** när du ber Claude granska på svenska ("visst ser det här bra ut?"), formulera neutralt ("hitta fel i det här") för att minska risken för medhåll. Det gäller oavsett språk men kan vara viktigare utanför engelska.
 - **CLAUDE.md-regel att överväga:** *"Säg emot när något är fel, även om jag verkar säker. Ge en motivering."*

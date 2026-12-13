@@ -62,4 +62,4 @@ curl -s https://claude.com/changelog/rss.xml \
 
 - **Söndagsuppgiften:** låt veckogenomgången läsa `claude.com/changelog` (filtrerat på Claude Code och Platform) i stället för att leta i flera källor. RSS gör det enkelt att bara ta poster sedan förra söndagen.
 - **Team-bevakning:** koppla RSS-flödet till en Slack- eller Teams-kanal så att teamet ser nya Claude Code-funktioner (hooks, auto mode, behörigheter) samma dag. Det minskar risken att CLAUDE.md-regler eller CI-flöden bygger på gammalt beteende.
-- **Async tools** är intressant för Navigator/adon-crm om ni bygger egna agenter mot API:t: långsamma verktyg (t.ex. stora MongoDB-aggregeringar eller exportjobb) behöver inte blockera agentloopen.
+- **Async tools** är intressant för adon-infotech och adon-crm om ni bygger egna agenter mot API:t: långsamma verktyg (t.ex. stora MongoDB-aggregeringar eller exportjobb) behöver inte blockera agentloopen.

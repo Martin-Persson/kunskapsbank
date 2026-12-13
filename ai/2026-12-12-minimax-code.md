@@ -90,6 +90,6 @@ npx @minimax-ai/code-acp@0.8.8 acp
 ## Så kan Martin använda det
 
 - **Jämförelse, inte byte:** intressant som referens för hur andra byggt Claude Code-liknande verktyg (headless-läge, ACP, AGENTS.md). Claude Code har mognare skills/hooks-ekosystem.
-- **AGENTS.md vs CLAUDE.md:** fler verktyg standardiserar på `AGENTS.md`. Överväg att i Navigator/adon-crm ha en `AGENTS.md` med gemensamma regler och låta `CLAUDE.md` referera till den, så att teamet kan använda olika agenter mot samma instruktioner.
+- **AGENTS.md vs CLAUDE.md:** fler verktyg standardiserar på `AGENTS.md`. Överväg att i adon-infotech och adon-crm ha en `AGENTS.md` med gemensamma regler och låta `CLAUDE.md` referera till den, så att teamet kan använda olika agenter mot samma instruktioner.
 - **Exitkoderna och "misslyckas hellre än att gå förbi en behörighetsfråga"** är bra designidéer för egna CI-steg med Claude Code headless: låt jobbet faila tydligt i stället för att köra med bredare behörigheter.
 - **Tokenpåståendet:** om det någon gång blir relevant – testa själv med samma modell och samma uppgift (t.ex. en avgränsad Trello-kort-implementation) och jämför tokenåtgång, i stället för att lita på siffran.
