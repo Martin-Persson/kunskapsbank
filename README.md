@@ -27,7 +27,7 @@ Mappar skapas först när de behövs.
 
 ### Veckosammanfattningar
 
-_(fylls på automatiskt)_
+- [Vecka 50 (7–13 dec 2026)](veckor/2026-W50.md)
 
 ### Anteckningar per ämne
 
@@ -42,6 +42,8 @@ _(fylls på automatiskt)_
 - [Samlad Claude-changelog med filter och RSS](claude/2026-12-12-claude-changelog-rss.md) (2026-12-12)
 - [Nattlig agenttriage med Claude Routines och Sentry MCP](claude/2026-12-12-sentry-claude-routines-agenttriage.md) (2026-12-12)
 - [Claude Duet – proaktiv arbetsagent](claude/2026-12-12-claude-duet.md) (2026-12-12)
+- [Claude Code changelog vecka 50 (2.1.339–2.1.346)](claude/2026-12-13-claude-code-changelog.md) (2026-12-13)
+- [Async tools i Messages API](claude/2026-12-13-async-tools-messages-api.md) (2026-12-13)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
