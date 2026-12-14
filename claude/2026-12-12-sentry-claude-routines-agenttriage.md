@@ -59,9 +59,34 @@ Tips från källan:
 
 Samma upplägg fungerar med cron + LLM-API eller en GitHub Action; Routines sköter schemat och MCP-anslutningen.
 
+### SDK-setup för Agent Tracing i Next.js (tillagt 2026-12-14)
+
+Källor: [Getting started](https://docs.sentry.io/product/agents/getting-started/) och [Next.js agent tracing](https://docs.sentry.io/platforms/javascript/guides/nextjs/agent-tracing.md).
+
+- **Versioner:** automatisk instrumentering av AI-SDK:er kräver `@sentry/nextjs` **11.0.0 eller senare** med tracing påslaget. Streamande gen_ai-spans kräver 10.61.0 eller senare.
+- **Integrationer som instrumenteras automatiskt från 11.0.0** (ingen manuell `integrations`-post behövs): Vercel AI SDK, OpenAI, Anthropic, Google Gen AI, LangChain, LangGraph, Mistral, Groq, Together AI, Mastra med flera.
+- **Steg:**
+  1. Skapa ett Sentry-projekt för repot.
+  2. Kör `npx sentry@latest` för att installera/konfigurera.
+  3. Skicka en agent-request.
+  4. Titta under **Explore → Agents**.
+  5. Namnge agenterna så att de kan filtreras.
+- **Integritet:** SDK:n spelar in prompter och svar (in- och utdata) **som standard**. Stäng av globalt:
+
+```ts
+Sentry.init({
+  dsn: process.env.SENTRY_DSN,
+  dataCollection: { genAI: { inputs: false, outputs: false } },
+});
+```
+
+  Det går också att styra per integration med `recordInputs` och `recordOutputs`.
+- **Conversations** (gruppera en chatt): anropa `Sentry.setConversationId("conv_abc123")` i början av varje request som gör AI-anrop (`null` nollställer). Anropa `Sentry.setUser({ id, email, username })` per request/session så att användarkolumnen fylls i.
+- Annat (inte läst): manuell instrumentering för egna runtimes och MCP-övervakning (`.../nextjs/mcp-monitoring.md`). `llms.txt` finns på `docs.sentry.io/llms.txt`.
+
 ## Begränsningar
 
-- Källorna visar ingen SDK-kod, inga paketnamn eller versioner för Agent Tracing – se `docs.sentry.io/product/agents/getting-started`.
+- Cookbook-källan visar ingen SDK-kod. Setupen ovan kommer från Sentry-dokumentationen. `sendDefaultPii` och `tracesSampleRate` för AI-spans beskrivs inte på de lästa sidorna, se tracing-sidan för Next.js.
 - Inget exakt schema (cron) eller Routine-konfiguration anges.
 - "Fixar samma dag" är en anekdot, inte ett mätvärde.
 - Sentrys inlägg är delvis marknadsföring för Sentry; mönstret är leverantörsneutralt.

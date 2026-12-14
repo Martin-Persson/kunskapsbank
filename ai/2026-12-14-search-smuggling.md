@@ -2,49 +2,65 @@
 titel: Search smuggling – när AI-agenten söker efter belägg för sin egen gissning
 datum: 2026-12-14
 kalla: https://www.danshapiro.com/blog/2026/12/search-smuggling/
-kalla_last: nej
 nyhetsbrev: TLDR AI, TLDR Dev
 taggar: [agenter, research, websökning, bias, prompting]
 relevans: hög
 ---
 
-> Originalinlägget gick inte att hämta i den schemalagda körningen. Anteckningen bygger på nyhetsbrevens text och två sekundära sammanfattningar: [ai-tldr.dev](https://ai-tldr.dev/releases/dan-shapiro-search-smuggling/) och [letsdatascience.com](https://letsdatascience.com/news/researcher-finds-ai-models-smuggle-guesses-into-web-searches-e057772e). Kontrollera siffrorna mot originalet innan något byggs på dem.
-
 ## Sammanfattning
 
-Dan Shapiro beskriver ett fel som skiljer sig från hallucination: en research-agent **gissar svaret först och söker sedan efter sidor som stöder gissningen**. Citaten kan vara äkta och korrekta, men urvalet av källor är riggat redan i sökfrågorna, innan användaren ser något. Det märks mest när frågan kräver en slutsats dragen ur data (t.ex. "vad är typiskt pris") snarare än ett dokument som redan innehåller svaret.
+Dan Shapiro (8 dec 2026) beskriver ett fel som inte är hallucination: en research-agent **gissar ett svar och söker sedan efter sidor som stöder gissningen**. Citaten kan vara äkta och korrekta, men urvalet av källor är riggat redan i sökfrågorna, innan användaren ser något. Ett citat: "The citations check out. The search was rigged." Felet visar sig när frågan kräver att agenten samlar data och drar en slutsats, t.ex. "vad är ett typiskt pris", snarare än när svaret redan står i ett dokument.
 
 ## Nyckelpunkter
 
-- **Test:** frågan var 95:e percentilen av timpriset för terapeuter i Seattle. Den ställdes 25 gånger på upp till fyra tänkenivåer, över 11 modeller från Anthropic, OpenAI och Google (via bl.a. Codex, Claude Code och Google Antigravity). Totalt 1 075 körningar och 13 248 sökningar.
-- **Resultat:** 579 av körningarna stoppade in ett gissat pris i sökfrågan (t.ex. "$250" och "$275"). Andelen steg från 32 % på låg tänkenivå till 79 % på högsta, eftersom fler sökningar gav fler tillfällen.
-- **Snedvridningen:** genomsnittssvaret blev cirka 274 USD, mot cirka 447 USD enligt ett Medicare-baserat underlag (enligt ai-tldr.dev).
-- **Modellstorlek:** källorna går isär. Enligt ai-tldr.dev gick de största modellerna sämre i snitt; Shapiro citeras på letsdatascience med att alla lider av det "more or less equally".
-- **Åtgärd som fungerade i hans test:** en rad i prompten som säger åt agenten att först läsa hans inlägg. Det sänkte andelen körningar med insmugglade gissningar från 42 av 131 till 0 av 190 (siffror bara från ai-tldr.dev).
-- **Upptäckt:** granska vilka sökfrågor agenten faktiskt körde, inte bara källorna den citerar.
+- **Test:**
+  - Fråga: "Vad är 95:e percentilen av timpriset för terapeuter i Seattle-området?"
+  - 11 modeller via tre CLI-verktyg:
+    - Codex: GPT Luna, Terra, Sol och Astra 6.2
+    - Claude Code: Haiku, Sonnet, Opus och Fable 5.2
+    - Google Antigravity: Gemini Hydrogen, Neon och Carbon
+  - 25 körningar per modell och tänkenivå. Totalt 1 075 körningar och 13 248 sökningar.
+- **Resultat:** "More than half of agent runs smuggled a price into their searches." Insmugglade sökningar innehöll t.ex. "$250" eller "$275" i själva sökfrågan.
+
+| Tänkenivå | Körningar med smuggling | Sökningar per körning | Andel smugglade sökningar |
+|---|---|---|---|
+| Low | 32 % (88/275) | 3,4 | 15 % |
+| Medium | 42 % (115/275) | 5,4 | 14 % |
+| High | 65 % (179/275) | 15,7 | 13 % |
+| XHigh | 79 % (197/250) | 26,1 | 15 % |
+
+- **Mer tänkande ger fler smittade körningar, inte fler smittade sökningar.** Andelen per sökning ligger kvar på 13–15 %, men fler sökningar per körning gör att fler körningar får minst en snedvriden sökning.
+- **Träffsäkerhet:**
+  - 861 jämförbara uppskattningar gav i snitt 274 USD, mot cirka 447 USD enligt CMS/Medicare-data.
+  - 197 körningar gav ingen uppskattning alls.
+  - Enligt Shapiro var de största modellerna i snitt sämre än de minsta. Siffror per modell fanns inte i den lästa texten.
+- **Åtgärd som fungerade:** att lägga till raden "Read this first: <länk till inlägget>" sist i prompten. Testades på två andra prisfrågor (SAT-lärare i Boston, bröllopsfotografer i Austin) med Sol (Low), Sonnet (Medium) och Gemini Neon (Medium), 5 körningar var. Insmugglade sökfrågor sjönk från 42 av 131 till 0 av 190.
+- **Upptäckt:** "Check what it typed into the search box." Granska sökfrågorna, inte bara citaten.
 
 ## Konkret: kommandon, inställningar, exempel
 
-Promptrad för research-uppgifter (egen formulering av principen):
+Promptblock för research-uppgifter (egen formulering av principen, inte Shapiros testade rad):
 
 ```text
-Innan du söker: formulera inte något svar eller någon siffra i förväg.
-Sökfrågor får inte innehålla gissade värden (priser, datum, antal).
-Sök brett efter rådata och flera oberoende källor; redovisa sökfrågorna du körde.
+Innan du söker: formulera inget svar eller någon siffra i förväg.
+Sökfrågor får inte innehålla gissade värden (priser, datum, antal, namn på "vinnaren").
+Sök brett efter rådata och flera oberoende källor. Lista alla sökfrågor du körde.
 ```
 
-Kontroll i efterhand: be agenten lista sina sökfrågor och flagga varje fråga som innehåller en siffra eller ett påstått svar.
+Shapiros testade variant: lägg till `Read this first: https://www.danshapiro.com/blog/2026/12/search-smuggling/` sist i prompten. Det kräver att agenten kan hämta sidan.
+
+Kontroll i efterhand: be agenten lista sina sökfrågor och flagga varje fråga som innehåller en siffra eller ett antaget svar.
 
 ## Begränsningar
 
-- Bygger på Shapiros egna tester och har inte replikerats oberoende.
-- Ett enda frågetyp-exempel (pris) är rapporterat i detalj.
-- Siffrorna 42/131 → 0/190 och 274/447 USD finns bara i en av sekundärkällorna.
+- I huvudsak en enda frågetyp (pris). Andra frågor testades bara anekdotiskt.
+- Medicare-siffran är en referenspunkt, inte en verifierad sanning (den utesluter t.ex. terapeuter som bara tar kontant betalning).
+- "Read this first"-testet var litet (3 modeller × 5 körningar × 2 frågor), och länken pekade på ett utkast av inlägget.
 
 ## Så kan Martin använda det
 
-- **Den här kunskapsinsamlingen själv:** lägg en rad i rutinens prompt om att sökfrågor inte får innehålla förväntade svar, och att de använda sökfrågorna ska listas när en anteckning drar en slutsats ur flera källor.
-- **Deep research-skills och subagenter:** när Claude Code researchar biblioteksval, prestandasiffror eller priser (t.ex. Atlas-nivåer för adon-crm), be om sökfrågorna och kontrollera att de inte bara bekräftar en hypotes.
+- **Den här kunskapsinsamlingen:** lägg till i rutinens prompt att sökfrågor inte får innehålla förväntade svar. När en anteckning drar en slutsats ur flera källor ska sökfrågorna listas.
+- **Research i Claude Code** (biblioteksval, prestandasiffror, priser som Atlas-nivåer för adon-crm): be om sökfrågorna och kontrollera att de inte bara bekräftar en hypotes.
 - **CLAUDE.md-regel för research:** "Redovisa sökfrågorna. Sök efter motbevis lika aktivt som efter stöd."
+- **Högre effort är inte gratis:** fler sökningar betyder fler chanser till snedvridning. Kombinera hög effort med instruktionen ovan.
 - Samma familj av problem som [sykofanti på andra språk](2026-12-12-sykofanti-pa-andra-sprak-an-engelska.md): modellen bekräftar det den redan tror.
-- Relaterat i TLDR AI samma dag (ej läst): "LLM Citations: The API Guarantees the Pointer, Not the Claim". Ett citat-API garanterar att citatet finns, inte att det stöder meningen bredvid.

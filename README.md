@@ -62,6 +62,9 @@ Mappar skapas först när de behövs.
 - [React-ramverk: overhead, Next.js App Router](utveckling/2026-12-10-react-ramverk-overhead-nextjs.md) (2026-12-10)
 - [Next.js: 'use cache' vs 'use cache: remote'](utveckling/2026-12-11-nextjs-use-cache-remote.md) (2026-12-11)
 - [CSS Wrapped 2026 – 33 nya funktioner i Chrome](utveckling/2026-12-13-css-wrapped-2026.md) (2026-12-13)
+- [startTransition och INP i React 19](utveckling/2026-12-14-starttransition-inp.md) (2026-12-14)
+- [HTML-tabell vs CSS grid för skärmläsare](utveckling/2026-12-14-html-table-vs-css-grid-tillganglighet.md) (2026-12-14)
+- [Designa AI-avslag som går att överklaga](utveckling/2026-12-14-designa-ai-avslag.md) (2026-12-14)
 
 #### testning/
 - [Formella metoder + property-based testing](testning/2026-12-10-formella-metoder-property-based-testing.md) (2026-12-10)
