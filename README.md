@@ -44,6 +44,7 @@ Mappar skapas först när de behövs.
 - [Claude Duet – proaktiv arbetsagent](claude/2026-12-12-claude-duet.md) (2026-12-12)
 - [Claude Code changelog vecka 50 (2.1.339–2.1.346)](claude/2026-12-13-claude-code-changelog.md) (2026-12-13)
 - [Async tools i Messages API](claude/2026-12-13-async-tools-messages-api.md) (2026-12-13)
+- [Superpowers-pluginet: processinstruktioner vs mål](claude/2026-12-14-superpowers-processinstruktioner-vs-mal.md) (2026-12-14)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
@@ -54,6 +55,8 @@ Mappar skapas först när de behövs.
 - [MiniMax Code – öppen terminalkodagent](ai/2026-12-12-minimax-code.md) (2026-12-12)
 - [Språkmodeller är mer inställsamma på andra språk](ai/2026-12-12-sykofanti-pa-andra-sprak-an-engelska.md) (2026-12-12)
 - [METR: AI-acceleration av Anthropics utveckling](ai/2026-12-13-metr-anthropic-ai-rd-acceleration.md) (2026-12-13)
+- [Miro tog bort AngularJS med kodagenter](ai/2026-12-14-miro-angularjs-bort-med-agenter.md) (2026-12-14)
+- [Search smuggling – agenten söker belägg för sin gissning](ai/2026-12-14-search-smuggling.md) (2026-12-14)
 
 #### utveckling/
 - [React-ramverk: overhead, Next.js App Router](utveckling/2026-12-10-react-ramverk-overhead-nextjs.md) (2026-12-10)
@@ -73,6 +76,8 @@ Mappar skapas först när de behövs.
 - [Egna linters, auto-fix-bot och auto-merge](devops/2026-12-10-egna-linters-och-auto-merge.md) (2026-12-10)
 - [Cloudflare cf CLI för agenter](devops/2026-12-10-cloudflare-cf-cli-for-agenter.md) (2026-12-10)
 - [Uber validerar failover med Muttloader](devops/2026-12-11-uber-failover-validering-muttloader.md) (2026-12-11)
+- [HashiCorps CI-incident – IaC-pipelinen är perimeter](devops/2026-12-14-hashicorp-ci-incident-iac-pipeline.md) (2026-12-14)
+- [Supabase CLI v3 – agentsäkert CLI-mönster](devops/2026-12-14-supabase-cli-v3-agentsaker-cli.md) (2026-12-14)
 
 #### arbetssatt/
 - [Build trap – Melissa Perri (Refactoring)](arbetssatt/2026-12-11-build-trap-melissa-perri.md) (2026-12-11)
@@ -80,6 +85,7 @@ Mappar skapas först när de behövs.
 
 ### Dagbok
 
+- [2026-12-14](dagbok/2026-12-14.md)
 - [2026-12-13](dagbok/2026-12-13.md)
 - [2026-12-12](dagbok/2026-12-12.md)
 - [2026-12-11](dagbok/2026-12-11.md)

@@ -3,6 +3,15 @@
 En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 
 
+<010f01a275343892-a4a9a306-3755-4110-94f6-3afc4046e808-000000@us-east-2.amazonses.com> | 2026-12-14 | AlphaSignal | OpenAI GPT-6.3 Astra: 3x usage, 24hr tasks, 10x cheaper
+<010001a275259da3-53f0d04f-5bea-4567-917e-be23f56d3727-000000@email.amazonses.com> | 2026-12-14 | TLDR AI | GPT-6.3 Astra, Inkling 2 Mini base, abc conjecture
+<20261214135932.3.3f3eb58c6472c581@mg-d0.substack.com> | 2026-12-14 | The Business Engineer | The Company as a World Model
+<zr2qsg5rSduxREB5RB-7bg@geopod-ismtpd-113> | 2026-12-14 | Forward Future | We Spent Billions of Tokens Testing Astra 6.3
+<010001a2749e3b3a-2448035f-d57c-4172-9882-751d9052af9b-000000@email.amazonses.com> | 2026-12-14 | TLDR Dev | GPT-6.3 Astra, Shopify's Rust rewrite, devs train AI for cash
+<010001a274959dfb-280ce859-a2ca-4489-958c-60a298675b3c-000000@email.amazonses.com> | 2026-12-14 | TLDR DevOps | HashiCorp CI Breach, Grafana's AI, 500K Servers
+<20261214110250.3.27cfd0e0c5bb2763@mg1.substack.com> | 2026-12-14 | Refactoring (Monday Ideas, Inkorg) | AI practice, emotional work, and readings!
+<6b1eecf34c754_19c3d02057ee@162.55.172.140-b2d1888ede2a.mail> | 2026-12-13 | Leadership in Tech | LT#372 Seven phrases I stole from staff engineers
+<010f01a2709b9786-b9d4e4e9-0dac-4c78-97e5-a9c31c0a8561-000000@us-east-2.amazonses.com> | 2026-12-13 | AlphaSignal | Inside Qwen4-35B: Four Tricks Powering Local AI Agents
 <20261213135930.3.b2d0286b3d967091@mg2.substack.com> | 2026-12-13 | The Business Engineer | The State of the Forward Deployed Engineer
 <20261212120215.3.ea4b904d3bce7042@mg2.substack.com> | 2026-12-12 | The Business Engineer | This Week in the AI Supercycle: The AI-Industrial Complex
 <20261212102045.3.9037d8ce98781e27.vb4cjqov@mg2.substack.com> | 2026-12-12 | System Design Newsletter | PRIORITY PASS DEADLINE (säljmejl, överhoppat)
