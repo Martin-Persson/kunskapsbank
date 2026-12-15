@@ -45,6 +45,8 @@ Mappar skapas först när de behövs.
 - [Claude Code changelog vecka 50 (2.1.339–2.1.346)](claude/2026-12-13-claude-code-changelog.md) (2026-12-13)
 - [Async tools i Messages API](claude/2026-12-13-async-tools-messages-api.md) (2026-12-13)
 - [Superpowers-pluginet: processinstruktioner vs mål](claude/2026-12-14-superpowers-processinstruktioner-vs-mal.md) (2026-12-14)
+- [CLAUDE.md testad + 5 misstag som förstör prompt-cachen](claude/2026-12-15-claude-md-test-och-prompt-caching.md) (2026-12-15)
+- [Claude-widgetar och Auto-modellrouter](claude/2026-12-15-claude-widgets-och-auto-router.md) (2026-12-15)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
@@ -57,6 +59,7 @@ Mappar skapas först när de behövs.
 - [METR: AI-acceleration av Anthropics utveckling](ai/2026-12-13-metr-anthropic-ai-rd-acceleration.md) (2026-12-13)
 - [Miro tog bort AngularJS med kodagenter](ai/2026-12-14-miro-angularjs-bort-med-agenter.md) (2026-12-14)
 - [Search smuggling – agenten söker belägg för sin gissning](ai/2026-12-14-search-smuggling.md) (2026-12-14)
+- [Samarbete slår routing – stark lead delegerar till billig modell](ai/2026-12-15-samarbete-slar-routing-perplexity.md) (2026-12-15)
 
 #### utveckling/
 - [React-ramverk: overhead, Next.js App Router](utveckling/2026-12-10-react-ramverk-overhead-nextjs.md) (2026-12-10)
@@ -65,11 +68,15 @@ Mappar skapas först när de behövs.
 - [startTransition och INP i React 19](utveckling/2026-12-14-starttransition-inp.md) (2026-12-14)
 - [HTML-tabell vs CSS grid för skärmläsare](utveckling/2026-12-14-html-table-vs-css-grid-tillganglighet.md) (2026-12-14)
 - [Designa AI-avslag som går att överklaga](utveckling/2026-12-14-designa-ai-avslag.md) (2026-12-14)
+- [Response.clone() buffrade hela nedladdningen](utveckling/2026-12-15-response-clone-buffrar-hela-nedladdningen.md) (2026-12-15)
+- [HTTP Cache-Control efter deploy – 1 av 8 uppsättningar höll](utveckling/2026-12-15-http-cache-control-efter-deploy.md) (2026-12-15)
+- [Astryx – Metas React-designsystem med MCP](utveckling/2026-12-15-astryx-designsystem-mcp.md) (2026-12-15)
 
 #### testning/
 - [Formella metoder + property-based testing](testning/2026-12-10-formella-metoder-property-based-testing.md) (2026-12-10)
 - [Tester som data (Fowler/Vaccari)](testning/2026-12-11-tester-som-data.md) (2026-12-11)
 - [Ephyra – agentisk property-based testing](testning/2026-12-11-ephyra-agentisk-property-based-testing.md) (2026-12-11)
+- [Meta code-proof – kodbevis i Lean](testning/2026-12-15-meta-code-proof-lean.md) (2026-12-15)
 
 #### systemdesign/
 - [Cloudflare Artifacts – Git för agenter](systemdesign/2026-12-11-cloudflare-artifacts-git-for-agenter.md) (2026-12-11)
@@ -81,13 +88,16 @@ Mappar skapas först när de behövs.
 - [Uber validerar failover med Muttloader](devops/2026-12-11-uber-failover-validering-muttloader.md) (2026-12-11)
 - [HashiCorps CI-incident – IaC-pipelinen är perimeter](devops/2026-12-14-hashicorp-ci-incident-iac-pipeline.md) (2026-12-14)
 - [Supabase CLI v3 – agentsäkert CLI-mönster](devops/2026-12-14-supabase-cli-v3-agentsaker-cli.md) (2026-12-14)
+- [GitLab 19.2+ gömmer instruktioner till AI-agenter](devops/2026-12-15-gitlab-dold-agentinstruktion.md) (2026-12-15)
 
 #### arbetssatt/
 - [Build trap – Melissa Perri (Refactoring)](arbetssatt/2026-12-11-build-trap-melissa-perri.md) (2026-12-11)
 - [Forward deployed engineer – rollens läge 2026](arbetssatt/2026-12-13-forward-deployed-engineer.md) (2026-12-13)
+- [Go och Oxide om AI-bidrag och LLM i granskning](arbetssatt/2026-12-15-llm-policy-granskning-go-oxide.md) (2026-12-15)
 
 ### Dagbok
 
+- [2026-12-15](dagbok/2026-12-15.md)
 - [2026-12-14](dagbok/2026-12-14.md)
 - [2026-12-13](dagbok/2026-12-13.md)
 - [2026-12-12](dagbok/2026-12-12.md)

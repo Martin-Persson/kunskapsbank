@@ -41,3 +41,8 @@ En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 <20261209084353.3.06c82decb545d549.sd262erg@mg2.substack.com> | 2026-12-09 | Refactoring | Gåvoprenumerationer (överhoppat)
 <20261209073924.3.0da3727052cb43ae.am75dfgd@mg-d1.substack.com> | 2026-12-09 | System Design Newsletter | Bekräfta prenumeration (överhoppat)
 <20261208225954.3.34e9560ddbb66c0c.z73mfv5j@mg-d1.substack.com> | 2026-12-08 | Refactoring | Välkomstmejl (överhoppat)
+<010f01a27a3fdf65-c128d6ac-8152-4490-9976-01fd7806c104-000000@us-east-2.amazonses.com> | 2026-12-15 | AlphaSignal | AI now watches your screen live and acts without being asked
+<010001a27a2cf434-dddd98e2-0557-4229-89af-a760f91d2ace-000000@email.amazonses.com> | 2026-12-15 | TLDR AI | OpenAI's Skydive, Gemini agent, DeepSeek Flash
+<4ApWeXISRY-mxwQBJ4iIuQ@geopod-ismtpd-78> | 2026-12-15 | Forward Future | Make AI earn your subscription
+<010001a279b64cce-9a963219-e4f7-4f9a-be23-64a36a3da276-000000@email.amazonses.com> | 2026-12-15 | TLDR Dev | ChatGPT Skydive, AI anxiety, using React Native in 2026
+<20261215055929.3.7d093bec8acea79c@mg-d1.substack.com> | 2026-12-15 | The Business Engineer | The Art of Angel Investing in AI (affärsinnehåll, överhoppat)
