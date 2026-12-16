@@ -74,6 +74,7 @@ Mappar skapas först när de behövs.
 - [Response.clone() buffrade hela nedladdningen](utveckling/2026-12-15-response-clone-buffrar-hela-nedladdningen.md) (2026-12-15)
 - [HTTP Cache-Control efter deploy – 1 av 8 uppsättningar höll](utveckling/2026-12-15-http-cache-control-efter-deploy.md) (2026-12-15)
 - [Astryx – Metas React-designsystem med MCP](utveckling/2026-12-15-astryx-designsystem-mcp.md) (2026-12-15)
+- [Konkatenera inte översatta strängar](utveckling/2026-12-16-konkatenera-inte-oversatta-strangar.md) (2026-12-16)
 
 #### testning/
 - [Formella metoder + property-based testing](testning/2026-12-10-formella-metoder-property-based-testing.md) (2026-12-10)
