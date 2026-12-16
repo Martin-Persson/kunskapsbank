@@ -46,3 +46,11 @@ En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 <4ApWeXISRY-mxwQBJ4iIuQ@geopod-ismtpd-78> | 2026-12-15 | Forward Future | Make AI earn your subscription
 <010001a279b64cce-9a963219-e4f7-4f9a-be23-64a36a3da276-000000@email.amazonses.com> | 2026-12-15 | TLDR Dev | ChatGPT Skydive, AI anxiety, using React Native in 2026
 <20261215055929.3.7d093bec8acea79c@mg-d1.substack.com> | 2026-12-15 | The Business Engineer | The Art of Angel Investing in AI (affärsinnehåll, överhoppat)
+<010001a27ee8e285-c7d34261-b411-418d-8106-5a825b08d6af-000000@email.amazonses.com> | 2026-12-16 | TLDR Dev | Agent teams at Anthropic, WebGPU atomics
+<010001a27ee07221-b037e688-55bb-4558-9dbb-359c3f23ecb6-000000@email.amazonses.com> | 2026-12-16 | TLDR DevOps | Cloudflare Programmable, Microsoft outage, AI routing
+<010001a27f64a1cb-d86de398-1a7d-4c1e-83bd-b4ae3b1e431d-000000@email.amazonses.com> | 2026-12-16 | TLDR AI | Gemini Decision 2, Lyria 4, Beal proof
+<010f01a27f6df93d-6f9dcec4-dbc1-4d72-a602-807b2ed01177-000000@us-east-2.amazonses.com> | 2026-12-16 | AlphaSignal | OpenCode free model, Google hash proof, Claude voice
+<5-a0_lDNSlOe4Le-m9GBRg@geopod-ismtpd-34> | 2026-12-16 | Forward Future | When AI Does the Work, Who Gets Paid?
+<20261216125929.3.989dd64229ac6c30@mg-d0.substack.com> | 2026-12-16 | The Business Engineer | The Palantir Mafia (affärsinnehåll, överhoppat)
+<20261216110149.3.eb515c9e7ad959a4@mg1.substack.com> | 2026-12-16 | Refactoring (Inkorg) | Feature management in the age of AI
+<20261215173036.3.c2846737158225c7@mg-d1.substack.com> | 2026-12-15 | The Engineering Manager | The podium of errors

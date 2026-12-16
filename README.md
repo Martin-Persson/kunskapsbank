@@ -47,6 +47,9 @@ Mappar skapas först när de behövs.
 - [Superpowers-pluginet: processinstruktioner vs mål](claude/2026-12-14-superpowers-processinstruktioner-vs-mal.md) (2026-12-14)
 - [CLAUDE.md testad + 5 misstag som förstör prompt-cachen](claude/2026-12-15-claude-md-test-och-prompt-caching.md) (2026-12-15)
 - [Claude-widgetar och Auto-modellrouter](claude/2026-12-15-claude-widgets-och-auto-router.md) (2026-12-15)
+- [Så skalar agentteam – Anthropics interna data](claude/2026-12-16-agentteam-skalning-anthropic.md) (2026-12-16)
+- [MCP events i Claude Code (beta)](claude/2026-12-16-mcp-events-claude-code.md) (2026-12-16)
+- [delegate-skills – delegera till andra kod-CLI:er](claude/2026-12-16-delegate-skills.md) (2026-12-16)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
@@ -89,15 +92,20 @@ Mappar skapas först när de behövs.
 - [HashiCorps CI-incident – IaC-pipelinen är perimeter](devops/2026-12-14-hashicorp-ci-incident-iac-pipeline.md) (2026-12-14)
 - [Supabase CLI v3 – agentsäkert CLI-mönster](devops/2026-12-14-supabase-cli-v3-agentsaker-cli.md) (2026-12-14)
 - [GitLab 19.2+ gömmer instruktioner till AI-agenter](devops/2026-12-15-gitlab-dold-agentinstruktion.md) (2026-12-15)
+- [GitHub PR-artifacts – rapporter och agentbevis på PR:en](devops/2026-12-16-github-pr-artifacts.md) (2026-12-16)
+- [Feature management när agenter skriver koden](devops/2026-12-16-feature-management-ai-refactoring.md) (2026-12-16)
+- [Agenter ska logga in "som sig själva" (Tailscale)](devops/2026-12-16-agentidentitet-tailscale-as-itself.md) (2026-12-16)
 
 #### arbetssatt/
 - [Build trap – Melissa Perri (Refactoring)](arbetssatt/2026-12-11-build-trap-melissa-perri.md) (2026-12-11)
 - [Forward deployed engineer – rollens läge 2026](arbetssatt/2026-12-13-forward-deployed-engineer.md) (2026-12-13)
 - [Go och Oxide om AI-bidrag och LLM i granskning](arbetssatt/2026-12-15-llm-policy-granskning-go-oxide.md) (2026-12-15)
+- [Podium of errors – årets tre värsta misstag](arbetssatt/2026-12-16-podium-of-errors.md) (2026-12-16)
 
 ### Dagbok
 
 - [2026-12-15](dagbok/2026-12-15.md)
+- [2026-12-16](dagbok/2026-12-16.md)
 - [2026-12-14](dagbok/2026-12-14.md)
 - [2026-12-13](dagbok/2026-12-13.md)
 - [2026-12-12](dagbok/2026-12-12.md)
