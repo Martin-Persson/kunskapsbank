@@ -50,6 +50,9 @@ Mappar skapas först när de behövs.
 - [Så skalar agentteam – Anthropics interna data](claude/2026-12-16-agentteam-skalning-anthropic.md) (2026-12-16)
 - [MCP events i Claude Code (beta)](claude/2026-12-16-mcp-events-claude-code.md) (2026-12-16)
 - [delegate-skills – delegera till andra kod-CLI:er](claude/2026-12-16-delegate-skills.md) (2026-12-16)
+- [Omtänkta best practices för Claude Code – från prompten till uppsättningen](claude/2026-12-17-omtankta-claude-code-best-practices.md) (2026-12-17)
+- [Sign in with Claude – inloggning i appar och plugins (beta)](claude/2026-12-17-sign-in-with-claude.md) (2026-12-17)
+- [Officiellt Rust-SDK för Claude API (beta)](claude/2026-12-17-claude-rust-sdk.md) (2026-12-17)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
@@ -96,15 +99,20 @@ Mappar skapas först när de behövs.
 - [GitHub PR-artifacts – rapporter och agentbevis på PR:en](devops/2026-12-16-github-pr-artifacts.md) (2026-12-16)
 - [Feature management när agenter skriver koden](devops/2026-12-16-feature-management-ai-refactoring.md) (2026-12-16)
 - [Agenter ska logga in "som sig själva" (Tailscale)](devops/2026-12-16-agentidentitet-tailscale-as-itself.md) (2026-12-16)
+- [Snyks software factory – generatorn får inte vara validatorn](devops/2026-12-17-snyk-software-factory.md) (2026-12-17)
+- [Hemlighetshantering – från .env till Vault](devops/2026-12-17-secrets-management-vault.md) (2026-12-17)
 
 #### arbetssatt/
 - [Build trap – Melissa Perri (Refactoring)](arbetssatt/2026-12-11-build-trap-melissa-perri.md) (2026-12-11)
 - [Forward deployed engineer – rollens läge 2026](arbetssatt/2026-12-13-forward-deployed-engineer.md) (2026-12-13)
 - [Go och Oxide om AI-bidrag och LLM i granskning](arbetssatt/2026-12-15-llm-policy-granskning-go-oxide.md) (2026-12-15)
 - [Podium of errors – årets tre värsta misstag](arbetssatt/2026-12-16-podium-of-errors.md) (2026-12-16)
+- [Var oenig med AI för att använda den väl (Goedecke)](arbetssatt/2026-12-17-var-oenig-med-ai.md) (2026-12-17)
+- [Kent Beck – mastery och AI som låter dig lära dig](arbetssatt/2026-12-17-kent-beck-mastery-ai.md) (2026-12-17)
 
 ### Dagbok
 
+- [2026-12-17](dagbok/2026-12-17.md)
 - [2026-12-15](dagbok/2026-12-15.md)
 - [2026-12-16](dagbok/2026-12-16.md)
 - [2026-12-14](dagbok/2026-12-14.md)

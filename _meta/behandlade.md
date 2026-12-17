@@ -54,3 +54,13 @@ En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 <20261216125929.3.989dd64229ac6c30@mg-d0.substack.com> | 2026-12-16 | The Business Engineer | The Palantir Mafia (affärsinnehåll, överhoppat)
 <20261216110149.3.eb515c9e7ad959a4@mg1.substack.com> | 2026-12-16 | Refactoring (Inkorg) | Feature management in the age of AI
 <20261215173036.3.c2846737158225c7@mg-d1.substack.com> | 2026-12-15 | The Engineering Manager | The podium of errors
+<010f01a2849b2b91-62d4ef34-eaab-453a-a4bb-c25956e4bcf6-000000@us-east-2.amazonses.com> | 2026-12-17 | AlphaSignal | Hermes Mobile, Gemini Titanium, π1
+<010001a2848aeab0-5b7010ea-e2ce-4f51-a243-67e1ae99def3-000000@email.amazonses.com> | 2026-12-17 | TLDR AI | Gemini Titanium, Muse Video 2, Jev 1.16
+<010001a284065289-58f4496a-088b-4b7c-970c-d9d1e49b5778-000000@email.amazonses.com> | 2026-12-17 | TLDR Dev | Be disagreeable to AI, Claude Rust SDK, Go vs Rust
+<V9UCGt7XSDKWzNv3OecGTw@geopod-ismtpd-65> | 2026-12-17 | Forward Future | Schools Get an AI Switch
+<20261217135924.3.c31a9a91b1e6c313@mg-d0.substack.com> | 2026-12-17 | The Business Engineer | The State of Frontier AI (affärsinnehåll, överhoppat)
+<20261217122303.3.7066bca02f12ecd4@mg-d0.substack.com> | 2026-12-17 | System Design Newsletter | How Modern Apps Manage Passwords, API Keys, and Secrets
+<20261217102046.3.9037d8ce98781e27.62f1jlue@mg-d1.substack.com> | 2026-12-17 | System Design Newsletter | Big O på 2 minuter (grundläggande, överhoppat)
+<6b238a38bca42_146b811867f@162.55.172.140-eef0ddad6161.mail> | 2026-12-17 | Leadership in Tech | LT#373 Risk tolerance
+<6b2314585dcad_144c096748@162.55.172.140-eef0ddad6161.mail> | 2026-12-16 | Programming Digest | Välkomstmejl (överhoppat)
+<20261217142930.3.d53c51baed1ca247@mg-d0.substack.com> | 2026-12-17 | Tidy First? (Kent Beck, Inkorg) | Human Need: Mastery
