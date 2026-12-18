@@ -64,3 +64,10 @@ En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 <6b238a38bca42_146b811867f@162.55.172.140-eef0ddad6161.mail> | 2026-12-17 | Leadership in Tech | LT#373 Risk tolerance
 <6b2314585dcad_144c096748@162.55.172.140-eef0ddad6161.mail> | 2026-12-16 | Programming Digest | Välkomstmejl (överhoppat)
 <20261217142930.3.d53c51baed1ca247@mg-d0.substack.com> | 2026-12-17 | Tidy First? (Kent Beck, Inkorg) | Human Need: Mastery
+<010001a289336708-dce796cb-0878-45a5-9a75-77971c316094-000000@email.amazonses.com> | 2026-12-18 | TLDR Dev | TypeScript 7.1, Safari's new tooltips, a coding font for astigmatism
+<010001a289af5c9c-20be93f4-8078-423a-a4dd-65e19eb71124-000000@email.amazonses.com> | 2026-12-18 | TLDR AI | Mistral 5, Inkling Interaction, Perplexity for Engineering
+<010001a2892bcc8a-2d4f91fd-893d-4e15-9158-17c9e0f2efb1-000000@email.amazonses.com> | 2026-12-18 | TLDR DevOps | Redis Breach, AWS WAF Update, Cilium Fixes
+<010f01a289badd62-2104844c-ae1c-4e74-9a3a-aeb361637136-000000@us-east-2.amazonses.com> | 2026-12-18 | AlphaSignal | Anthropic funds Claude's biology finds, Mistral cuts model size 33%
+<uSsOF-HyRziGQx9g-Xakyw@geopod-ismtpd-27> | 2026-12-18 | Forward Future | Lutnick Grilled Over NVIDIA Chip Diversion
+<20261218125929.3.c34c63520f003748@mg-d1.substack.com> | 2026-12-18 | The Business Engineer | The AI Supercycle in 2027 (affärsinnehåll, överhoppat)
+<20261218141126.3.915c00a6e61879bc.iwvwiizy@mg1.substack.com> | 2026-12-18 | Refactoring | Presentkortspåminnelse (överhoppat)

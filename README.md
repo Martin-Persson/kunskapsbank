@@ -53,6 +53,7 @@ Mappar skapas först när de behövs.
 - [Omtänkta best practices för Claude Code – från prompten till uppsättningen](claude/2026-12-17-omtankta-claude-code-best-practices.md) (2026-12-17)
 - [Sign in with Claude – inloggning i appar och plugins (beta)](claude/2026-12-17-sign-in-with-claude.md) (2026-12-17)
 - [Officiellt Rust-SDK för Claude API (beta)](claude/2026-12-17-claude-rust-sdk.md) (2026-12-17)
+- [Quick write i Claude Desktop och röstdiktering i Claude Code](claude/2026-12-18-quick-write-och-rostdiktering.md) (2026-12-18)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
@@ -66,6 +67,7 @@ Mappar skapas först när de behövs.
 - [Miro tog bort AngularJS med kodagenter](ai/2026-12-14-miro-angularjs-bort-med-agenter.md) (2026-12-14)
 - [Search smuggling – agenten söker belägg för sin gissning](ai/2026-12-14-search-smuggling.md) (2026-12-14)
 - [Samarbete slår routing – stark lead delegerar till billig modell](ai/2026-12-15-samarbete-slar-routing-perplexity.md) (2026-12-15)
+- [Devin – Neon mot Opus, att mäta agentens beteende som lagkamrat](ai/2026-12-18-devin-neon-vs-opus-agent-ux.md) (2026-12-18)
 
 #### utveckling/
 - [React-ramverk: overhead, Next.js App Router](utveckling/2026-12-10-react-ramverk-overhead-nextjs.md) (2026-12-10)
@@ -78,12 +80,15 @@ Mappar skapas först när de behövs.
 - [HTTP Cache-Control efter deploy – 1 av 8 uppsättningar höll](utveckling/2026-12-15-http-cache-control-efter-deploy.md) (2026-12-15)
 - [Astryx – Metas React-designsystem med MCP](utveckling/2026-12-15-astryx-designsystem-mcp.md) (2026-12-15)
 - [Konkatenera inte översatta strängar](utveckling/2026-12-16-konkatenera-inte-oversatta-strangar.md) (2026-12-16)
+- [TypeScript 7.1 – import attributes, nytt kompilator-API, upp till 2x snabbare](utveckling/2026-12-18-typescript-7-1.md) (2026-12-18)
+- [Safari 27.3 – Temporal, CSS @function, popover="hint" och dialog closedby](utveckling/2026-12-18-safari-27-3-temporal-css-function-popover-hint.md) (2026-12-18)
 
 #### testning/
 - [Formella metoder + property-based testing](testning/2026-12-10-formella-metoder-property-based-testing.md) (2026-12-10)
 - [Tester som data (Fowler/Vaccari)](testning/2026-12-11-tester-som-data.md) (2026-12-11)
 - [Ephyra – agentisk property-based testing](testning/2026-12-11-ephyra-agentisk-property-based-testing.md) (2026-12-11)
 - [Meta code-proof – kodbevis i Lean](testning/2026-12-15-meta-code-proof-lean.md) (2026-12-15)
+- [Vad händer efter att en agent-PR mergats? – storlek förklarar det mesta](testning/2026-12-18-agent-pr-efter-merge.md) (2026-12-18)
 
 #### systemdesign/
 - [Cloudflare Artifacts – Git för agenter](systemdesign/2026-12-11-cloudflare-artifacts-git-for-agenter.md) (2026-12-11)
@@ -101,6 +106,8 @@ Mappar skapas först när de behövs.
 - [Agenter ska logga in "som sig själva" (Tailscale)](devops/2026-12-16-agentidentitet-tailscale-as-itself.md) (2026-12-16)
 - [Snyks software factory – generatorn får inte vara validatorn](devops/2026-12-17-snyk-software-factory.md) (2026-12-17)
 - [Hemlighetshantering – från .env till Vault](devops/2026-12-17-secrets-management-vault.md) (2026-12-17)
+- [Redis CI-intrång – kapade GitHub-konton dumpade hemligheter via workflows](devops/2026-12-18-redis-ci-intrang-github-tokens.md) (2026-12-18)
+- [Plattformen måste redovisa vad agenterna gör (CNCF)](devops/2026-12-18-plattformen-maste-redovisa-agenternas-handlingar.md) (2026-12-18)
 
 #### arbetssatt/
 - [Build trap – Melissa Perri (Refactoring)](arbetssatt/2026-12-11-build-trap-melissa-perri.md) (2026-12-11)
@@ -112,6 +119,7 @@ Mappar skapas först när de behövs.
 
 ### Dagbok
 
+- [2026-12-18](dagbok/2026-12-18.md)
 - [2026-12-17](dagbok/2026-12-17.md)
 - [2026-12-15](dagbok/2026-12-15.md)
 - [2026-12-16](dagbok/2026-12-16.md)
