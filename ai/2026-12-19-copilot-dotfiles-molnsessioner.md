@@ -2,13 +2,12 @@
 titel: GitHub Copilot – personliga skills, agenter och instruktioner i molnsessioner via dotfiles
 datum: 2026-12-19
 kalla: https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/
-kalla_last: nej
 nyhetsbrev: TLDR DevOps (18 dec, från "Värt att kolla senare")
 taggar: [github-copilot, skills, agenter, dotfiles, molnagenter]
 relevans: medel
 ---
 
-Changelog-inlägget lästes inte, eftersom det inte dök upp i sökresultaten. Lästa källor: GitHubs dokumentation <https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/personalize-cloud-sessions> (sökvägarna kommer från den del som bara lästes via sammanfattning) och nyhetssajten <https://ai-tldr.dev/releases/github-copilot-cloud-dotfiles-customizations/> (2026-12-17).
+Lästa källor: changelog-inlägget (publicerat 2026-12-17; läst vid ett nytt försök samma kväll, via omdirigering till blog.github.com), GitHubs dokumentation <https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/personalize-cloud-sessions> och nyhetssajten <https://ai-tldr.dev/releases/github-copilot-cloud-dotfiles-customizations/>. Changeloggen bekräftar att molnet läser en `.copilot`-katalog i dotfiles-repot med "samma mappstruktur" som lokala `~/.copilot`, men anger inga enskilda filnamn. Sökvägarna nedan kommer från dokumentationen, där den delen bara lästes via sammanfattning.
 
 ## Sammanfattning
 
@@ -35,8 +34,12 @@ dotfiles/                      # ditt repo
 ```
 
 1. Kopiera bara skills, instruktioner och agentdefinitioner från lokala `~/.copilot`, inte inställningar, loggar eller sessionsdata.
-2. Aktivera dotfiles och välj repo på <https://github.com/settings/copilot/coding_agent> (eller i Codespaces-inställningarna).
-3. Starta sessionen som **Cloud**, inte **Actions**.
+   Changeloggen hänvisar till en färdig prompt i dokumentationen (avsnittet "Enabling dotfiles for your cloud sessions") som man kör i en lokal Copilot-session för att skapa repot.
+2. Gå till <https://github.com/settings/copilot/coding_agent>, välj dotfiles-repot och slå på **"Sync your customizations to the cloud"** (finns också i Codespaces-inställningarna).
+3. Kontrollera resultatet på <https://github.com/copilot/customize> under fliken **Installed**.
+4. Starta sessionen som **Cloud**, inte **Actions**. Enligt changeloggen följer anpassningarna med oavsett om sessionen startas från github.com eller GitHub Mobile. CLI och VS Code nämns inte, eftersom de redan läser lokala `~/.copilot`.
+
+Tillgängligt på github.com och GitHub Enterprise Cloud. GHES får stöd i version 3.25. Changeloggen nämner inga planbegränsningar.
 
 ## Begränsningar
 
