@@ -51,9 +51,10 @@ Mappar skapas först när de behövs.
 - [MCP events i Claude Code (beta)](claude/2026-12-16-mcp-events-claude-code.md) (2026-12-16)
 - [delegate-skills – delegera till andra kod-CLI:er](claude/2026-12-16-delegate-skills.md) (2026-12-16)
 - [Omtänkta best practices för Claude Code – från prompten till uppsättningen](claude/2026-12-17-omtankta-claude-code-best-practices.md) (2026-12-17)
-- [Sign in with Claude – inloggning i appar och plugins (beta)](claude/2026-12-17-sign-in-with-claude.md) (2026-12-17)
+- [Sign in with Claude – inloggning i appar och plugins (beta)](claude/2026-12-17-sign-in-with-claude.md) (2026-12-17, uppdaterad 2026-12-19)
 - [Officiellt Rust-SDK för Claude API (beta)](claude/2026-12-17-claude-rust-sdk.md) (2026-12-17)
 - [Quick write i Claude Desktop och röstdiktering i Claude Code](claude/2026-12-18-quick-write-och-rostdiktering.md) (2026-12-18)
+- [Whiteboard – visuell granskning av agentskriven kod (Claude Code-plugin)](claude/2026-12-19-whiteboard-visuell-kodgranskning.md) (2026-12-19)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
@@ -68,6 +69,9 @@ Mappar skapas först när de behövs.
 - [Search smuggling – agenten söker belägg för sin gissning](ai/2026-12-14-search-smuggling.md) (2026-12-14)
 - [Samarbete slår routing – stark lead delegerar till billig modell](ai/2026-12-15-samarbete-slar-routing-perplexity.md) (2026-12-15)
 - [Devin – Neon mot Opus, att mäta agentens beteende som lagkamrat](ai/2026-12-18-devin-neon-vs-opus-agent-ux.md) (2026-12-18)
+- [Lies, Damned Lies, and AI Benchmarks – läs tracesen (Hamel Husain)](ai/2026-12-19-ai-benchmarks-ljuger.md) (2026-12-19)
+- [Opik – öppen tracing och evals för LLM-appar](ai/2026-12-19-opik-llm-observability.md) (2026-12-19)
+- [GitHub Copilot – personliga skills och agenter i molnsessioner via dotfiles](ai/2026-12-19-copilot-dotfiles-molnsessioner.md) (2026-12-19)
 
 #### utveckling/
 - [React-ramverk: overhead, Next.js App Router](utveckling/2026-12-10-react-ramverk-overhead-nextjs.md) (2026-12-10)
@@ -82,6 +86,7 @@ Mappar skapas först när de behövs.
 - [Konkatenera inte översatta strängar](utveckling/2026-12-16-konkatenera-inte-oversatta-strangar.md) (2026-12-16)
 - [TypeScript 7.1 – import attributes, nytt kompilator-API, upp till 2x snabbare](utveckling/2026-12-18-typescript-7-1.md) (2026-12-18)
 - [Safari 27.3 – Temporal, CSS @function, popover="hint" och dialog closedby](utveckling/2026-12-18-safari-27-3-temporal-css-function-popover-hint.md) (2026-12-18)
+- [TanStack Hotkeys 1.0 – kortkommandon som fungerar på alla layouter](utveckling/2026-12-19-tanstack-hotkeys-1-0.md) (2026-12-19)
 
 #### testning/
 - [Formella metoder + property-based testing](testning/2026-12-10-formella-metoder-property-based-testing.md) (2026-12-10)
@@ -119,6 +124,7 @@ Mappar skapas först när de behövs.
 
 ### Dagbok
 
+- [2026-12-19](dagbok/2026-12-19.md)
 - [2026-12-18](dagbok/2026-12-18.md)
 - [2026-12-17](dagbok/2026-12-17.md)
 - [2026-12-15](dagbok/2026-12-15.md)

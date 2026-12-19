@@ -71,3 +71,4 @@ En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 <uSsOF-HyRziGQx9g-Xakyw@geopod-ismtpd-27> | 2026-12-18 | Forward Future | Lutnick Grilled Over NVIDIA Chip Diversion
 <20261218125929.3.c34c63520f003748@mg-d1.substack.com> | 2026-12-18 | The Business Engineer | The AI Supercycle in 2027 (affärsinnehåll, överhoppat)
 <20261218141126.3.915c00a6e61879bc.iwvwiizy@mg1.substack.com> | 2026-12-18 | Refactoring | Presentkortspåminnelse (överhoppat)
+<20261219135926.3.022856dad0ecb18b@mg-d0.substack.com> | 2026-12-19 | The Business Engineer | This Week in the AI Supercycle (affärsinnehåll, överhoppat)
