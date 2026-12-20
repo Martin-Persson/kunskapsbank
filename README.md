@@ -25,6 +25,8 @@ Mappar skapas först när de behövs.
 
 ## Innehåll
 
+**Börja här:** [Nyttoranking – vad som ger mest på jobbet](nyttoranking.md) · [Samlat CLAUDE.md-förslag för adon-infotech och adon-crm](claude/2026-12-20-claude-md-forslag-adon.md)
+
 ### Veckosammanfattningar
 
 - [Vecka 51 (14–20 dec 2026)](veckor/2026-W51.md)
@@ -58,6 +60,7 @@ Mappar skapas först när de behövs.
 - [Whiteboard – visuell granskning av agentskriven kod (Claude Code-plugin)](claude/2026-12-19-whiteboard-visuell-kodgranskning.md) (2026-12-19)
 - [Claude Code changelog vecka 51 (2.1.347–2.1.353) + Claude Platform](claude/2026-12-20-claude-code-changelog.md) (2026-12-20)
 - [evals-skills – skills som låter kodagenten bygga evals (Hamel Husain & Shreya Shankar)](claude/2026-12-20-evals-skills-hamel.md) (2026-12-20)
+- [Samlat förslag – AGENTS.md/CLAUDE.md för adon-infotech och adon-crm](claude/2026-12-20-claude-md-forslag-adon.md) (2026-12-20)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)

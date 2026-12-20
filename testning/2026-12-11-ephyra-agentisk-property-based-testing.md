@@ -36,7 +36,7 @@ Artikeln ger inga installationskommandon eller kodexempel. Arbetssättet är:
 
 ## Så kan Martin använda det
 
-- **Ta idén, inte nödvändigtvis verktyget:** i TypeScript-projekten går samma loop att göra med fast-check. Låt Claude Code skriva en `fc.record(...)`-generator för t.ex. kampanj- och budgetobjekt i Navigator, kör med `c8`/Vitest-täckning och be agenten i nästa runda utöka generatorn för att nå otäckta grenar.
+- **Ta idén, inte nödvändigtvis verktyget:** i TypeScript-projekten går samma loop att göra med fast-check. Låt Claude Code skriva en `fc.record(...)`-generator för t.ex. kund- och ärendeobjekt i adon-crm, kör med `c8`/Vitest-täckning och be agenten i nästa runda utöka generatorn för att nå otäckta grenar.
 - **Egenskaper att formulera själv:** "summan av kanalbudgetar ≤ total budget", "en MongoDB-aggregering per dag summerar till totalen för perioden", "omräkning är idempotent".
 - **LiteLLM-buggen** är en påminnelse för egna agentintegrationer: testa streaming-fallet separat från icke-streaming när verktygsanrop används.
 - Se [Formella metoder + property-based testing](2026-12-10-formella-metoder-property-based-testing.md) och [Tester som data](2026-12-11-tester-som-data.md).

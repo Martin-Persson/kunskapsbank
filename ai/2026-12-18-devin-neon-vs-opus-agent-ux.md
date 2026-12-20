@@ -73,5 +73,5 @@ Exempel på CLAUDE.md-regler som täcker Opus svagheter enligt studien (egen for
 
 - **CLAUDE.md-reglerna ovan** passar direkt i /kort-flödet för adon-infotech och adon-crm: ingen merge utan uttrycklig order, reproducera lokalt i stället för att fråga, och alltid en avslutande status. Det är precis de beteenden som skilde modellerna åt.
 - **Utnyttja Opus styrka:** att Opus kör hooks och tester självmant och fångar UI-detaljer passar bra för React/Next.js-gränssnitt. Behåll den för frontend-kort.
-- **Mät ditt eget flöde lätt:** när navigator-kortflödet granskar svar från Claude Code, för en enkel räkning av "fick jag upprepa mig?" och "gick den utanför kortet?". Efter några veckor vet du vilka regler som behövs.
+- **Mät ditt eget flöde lätt:** när /kort-flödet granskar svar från Claude Code, för en enkel räkning av "fick jag upprepa mig?" och "gick den utanför kortet?". Efter några veckor vet du vilka regler som behövs.
 - Kopplar till [samarbete slår routing](2026-12-15-samarbete-slar-routing-perplexity.md) och [agentteam i Anthropic](../claude/2026-12-16-agentteam-skalning-anthropic.md).

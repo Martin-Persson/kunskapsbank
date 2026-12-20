@@ -68,7 +68,7 @@ Utvärderingsloopen:
 
 ## Så kan Martin använda det
 
-- **Kopiera checklistan till Navigator och adon-crm:**
+- **Kopiera checklistan till adon-infotech och adon-crm:**
   - Lägg till sektionerna *Testing / Risk / How to revert* i PR-mallen.
   - Skapa en `REVIEW.md` där återkommande review-kommentarer samlas.
   - Lägg `CODEOWNERS` på auth, MongoDB-migreringar, betalning och `.github/workflows/`.

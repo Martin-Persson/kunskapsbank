@@ -35,7 +35,7 @@ Refactoring Podcast avsnitt 78 (Luca Rossi, 11 dec 2026) med Melissa Perri, för
 
 ## Så kan Martin använda det
 
-- **/kort-flödet:** lägg till ett fält "Förväntat utfall" i Trello-korten för Navigator och adon-crm, och be Claude i granskningssteget kontrollera att ändringen faktiskt stödjer utfallet – inte bara att koden fungerar.
+- **/kort-flödet:** lägg till ett fält "Förväntat utfall" i Trello-korten för adon-infotech och adon-crm, och be Claude i granskningssteget kontrollera att ändringen faktiskt stödjer utfallet – inte bara att koden fungerar.
 - **Specs i Claude Code:** håll planerna korta och per kort (en sida), så att de faktiskt läses och granskas i PR:en.
 - **Grundarbetet först:** Perris erfarenhet bekräftar att CLAUDE.md, designsystem och komponentregler är det som gör AI-flödet snabbt – lägg tid där innan stora funktioner.
 - **Kundkontakt:** när adon-crm-användare rapporterar problem, läs originalbeskrivningen själv i stället för bara en sammanfattning.

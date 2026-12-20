@@ -47,7 +47,7 @@ Claude Duet är Anthropics proaktiva agent för arbete, en fristående app. Den 
 - Webb: `https://claude.ai/duet`
 - Kom igång: <https://support.claude.com/en/articles/17631495-get-started-with-claude-duet>
 - Mac: <https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac>
-- Exempel på stående regel (formulering i chatten): *"Du får posta dagliga statusuppdateringar i #team-navigator utan att fråga. Fråga alltid innan du mejlar kunder."*
+- Exempel på stående regel (formulering i chatten): *"Du får posta dagliga statusuppdateringar i teamets projektkanal utan att fråga. Fråga alltid innan du mejlar kunder."*
 - Exempel på mål i stället för uppgift: *"Se till att alla PR:er i adon-crm som väntat på review i mer än två dagar får en påminnelse, och sammanfatta läget varje morgon."*
 
 ## Begränsningar

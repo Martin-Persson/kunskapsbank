@@ -51,7 +51,7 @@ security review of this branch against main
 security audit of ./services/auth only
 security audit this codebase at medium effort
 write a threat model file for this repository
-security audit of the changes since the last audit, baseline ~/audits/navigator/report/baseline.json
+security audit of the changes since the last audit, baseline ~/audits/adon-crm/report/baseline.json
 ```
 
 Föreslaget schema från README: diff review på varje PR, inkrementell unit review vid push till main eller nattligen, full granskning inför release eller veckovis. Exempel för GitHub Actions finns i `diff-review/examples/` och `unit-review/examples/` (innehållet lästes inte).
@@ -66,7 +66,7 @@ Föreslaget schema från README: diff review på varje PR, inkrementell unit rev
 
 ## Så kan Martin använda det
 
-- **Kör en full unit review på Navigator och adon-crm en gång** (effort medium), spara `baseline.json` utanför repot, och gå igenom `FINAL-REPORT.md` med fokus på höga fynd. Särskilt intressant: auth-flöden i Next.js (middleware, server actions), MongoDB-frågor byggda från request-data och API-nycklar.
+- **Kör en full unit review på adon-infotech och adon-crm en gång** (en baseline per repo) (effort medium), spara `baseline.json` utanför repot, och gå igenom `FINAL-REPORT.md` med fokus på höga fynd. Särskilt intressant: auth-flöden i Next.js (middleware, server actions), MongoDB-frågor byggda från request-data och API-nycklar.
 - **Diff review i CI** på PR:er som rör `app/api/`, `middleware.ts` eller auth – som ett komplement till [Claude Approvals](2026-12-10-claude-approvals-kodgranskning.md), inte en ersättning.
 - **Lär av designen till egna skills:** mönstret "dela upp i enheter → read-only-granskare parallellt → oberoende verifierare → pass över helheten" går att återanvända i en egen review-skill för /kort-flödet.
 - **Regel för triage:** behandla medel/låga fynd som hypoteser; be Claude skriva ett test som reproducerar innan du fixar.

@@ -56,6 +56,6 @@ Problemet med delade nycklar: man kan inte se vilken agent som anropar, agentern
 
 ## Så kan Martin använda det
 
-- Om adon-crm eller Navigator någon gång exponerar en **MCP-server** för agenter: designa redan nu för en identitet per agent och avgränsade tokens, inte en delad API-nyckel i `.env`.
+- Om adon-crm eller adon-infotech någon gång exponerar en **MCP-server** för agenter: designa redan nu för en identitet per agent och avgränsade tokens, inte en delad API-nyckel i `.env`.
 - Även utan WAG går principen att tillämpa direkt: ge varje automatisk agent (CI-bot, schemalagd Claude-uppgift) en egen token med minsta möjliga scope, så att den kan återkallas separat.
 - Bevaka Okta-stödet. Det avgör om WAG blir praktiskt i vanliga SaaS-miljöer.

@@ -87,8 +87,8 @@ Skydda kontraktet i CI: låt ett jobb flagga PR:er där en agent ändrat filer u
 
 ## Så kan Martin använda det
 
-- **CLAUDE.md-regel för Navigator och adon-crm:** "Ändra aldrig filer under `tests/data/` utan att fråga. Nya testfall läggs till som nya rader; befintliga rader är kontraktet." Kombinera med CODEOWNERS så att PR-granskningen alltid fångar ändringar i kontraktet.
-- **Budget- och kampanjregler i Navigator** (trösklar, kanaler som aktiveras, minsta dagsbudget) är perfekta för tabeller: en rad per budgetnivå och förväntad kanalmix. Det blir lättare att se vilka kantfall som saknas än i en hög `it()`-block.
+- **CLAUDE.md-regel för adon-infotech och adon-crm:** "Ändra aldrig filer under `tests/data/` utan att fråga. Nya testfall läggs till som nya rader; befintliga rader är kontraktet." Kombinera med CODEOWNERS så att PR-granskningen alltid fångar ändringar i kontraktet.
+- **Affärsregler i adon-crm** (behörigheter per roll, statusövergångar, prisregler) är perfekta för tabeller: en rad per fall och förväntat utfall. Det blir lättare att se vilka kantfall som saknas än i en hög `it()`-block.
 - **Behörigheter i adon-crm**: en tabell `roll × resurs × förväntat utfall` ersätter många nästan identiska tester och visar luckor direkt.
 - **I /kort-flödet:** låt Claude först föreslå nya rader i datafilen (som du godkänner), och först därefter implementera. Då blir testfallen specen, inte en eftertanke.
 - Se även [property-based testing](2026-12-10-formella-metoder-property-based-testing.md) och [Ephyra](2026-12-11-ephyra-agentisk-property-based-testing.md) för att låta en agent hitta fall du inte tänkt på.

@@ -33,5 +33,5 @@ Tornike Onoprishvili driver Iko Run, en gratis statisk webbhost där agenter pub
 
 ## Så kan Martin använda det
 
-- **Om Navigator eller adon-crm ska öppnas för agenter**, till exempel för marknadsförare som använder Claude: börja med ett välbeskrivet REST-API och en `llms.txt` med curl-exempel. Bygg en MCP-server först när det finns ett konkret behov.
+- **Om adon-crm eller adon-infotech ska öppnas för agenter**, till exempel för användare som jobbar i Claude: börja med ett välbeskrivet REST-API och en `llms.txt` med curl-exempel. Bygg en MCP-server först när det finns ett konkret behov.
 - **Intern dokumentation:** en `llms.txt` eller kort Markdown-dokumentation i repot är det Claude Code faktiskt läser när den startas mot ett API. Det är billigt att lägga till.

@@ -43,6 +43,6 @@ Fabien Dumay, grundare av Putnami, mätte den 9 december 2026 hur mycket CPU-tid
 
 ## Så kan Martin använda det
 
-- **Stora listor i App Router:** om en sida i Navigator eller adon-crm renderar långa tabeller på servern, som kampanjlistor eller kundlistor, kan ramverkets overhead per element märkas. Paginera, virtualisera, eller rendera tunga listor som klientkomponenter med data från API.
+- **Stora listor i App Router:** om en sida i adon-infotech eller adon-crm renderar långa tabeller på servern, som kundlistor eller aktivitetsloggar, kan ramverkets overhead per element märkas. Paginera, virtualisera, eller rendera tunga listor som klientkomponenter med data från API.
 - **Mät innan ni optimerar:** kör en enkel profilering (`next build && next start` plus `autocannon` mot en tung sida) för att se om ramverket eller databasen är flaskhalsen.
 - **Inget skäl att byta ramverk** för interna admin-verktyg. Där är databas och nätverk viktigare än några millisekunders CPU.

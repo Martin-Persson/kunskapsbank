@@ -91,7 +91,7 @@ Invalidera vid skrivning: `revalidateTag(\`product-price-${id}\`)` i server acti
 
 ## Så kan Martin använda det
 
-- **Granska Navigator och adon-crm:** sök efter `'use cache'` och kontrollera med checklistan ovan om de faktiskt träffar i produktion. Särskilt funktioner som anropas inuti Suspense-gränser där cookies/tenant läses.
+- **Granska adon-infotech och adon-crm:** sök efter `'use cache'` och kontrollera med checklistan ovan om de faktiskt träffar i produktion. Särskilt funktioner som anropas inuti Suspense-gränser där cookies/tenant läses.
 - **MongoDB-aggregeringar** för dashboards (t.ex. kampanjstatistik per kund och dag) är typiska kandidater för `'use cache: remote'` med `cacheTag` per kund och `revalidateTag` när ny data skrivs.
 - **Självhostat?** Sätt `cacheHandlers` mot Redis, annars blir cachen per process.
 - **CLAUDE.md-regel:** "Använd `'use cache: remote'` för dyra DB-anrop vid request-tid; läs aldrig cookies/headers inuti cachade funktioner; lägg alltid till `cacheTag` och motsvarande `revalidateTag`."

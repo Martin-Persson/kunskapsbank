@@ -47,7 +47,7 @@ Resultat enligt artikeln: medianens svarstid och CPU ungefär halverades, och vi
 
 ## Så kan Martin använda det
 
-- **Bygg verifieringsloopen innan agenterna skriver kod.** Vid större refaktoreringar i Navigator (t.ex. Pages → App Router eller byte av datalager mot MongoDB): spela först in request/response-par från nuvarande API-routes som JSON-fixtures. Låt sedan Claude Code implementera tills fixtures passerar.
+- **Bygg verifieringsloopen innan agenterna skriver kod.** Vid större refaktoreringar i adon-crm eller adon-infotech (t.ex. Pages → App Router eller ett nytt datalager mot MongoDB): spela först in request/response-par från nuvarande API-routes som JSON-fixtures. Låt sedan Claude Code implementera tills fixtures passerar.
 - **Spärrhake-mönstret går att återskapa i Vitest/Jest** med `test.fails`. Kräv att markeringen tas bort i samma PR som fixen.
 - **Låt en annan modell granska.** Om Claude skriver, låt en annan modell eller konfiguration granska. Det minskar delade blinda fläckar.
 - **Lättviktig koordinering mellan parallella agenter:** en delad fil eller ett Trello-kort per uppgift, med "vilka sökvägar jag rör" och en tidsgräns på anspråket.

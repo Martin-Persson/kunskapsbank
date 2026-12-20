@@ -50,7 +50,7 @@ Efter att alla antimönster togs bort sjönk kostnaden per ärende med ~23 %, oc
 
 ## Så kan Martin använda det
 
-- **Granska CLAUDE.md i Navigator och adon-crm:** stryk "IMPORTANT/MUST", stryk "dubbelkolla alltid" och ersätt steglistor med mål + klarkriterier + skäl. Lägg till "gäller när …, eftersom …" på varje kvarvarande regel. Kör `/doctor prompt-audit`.
+- **Granska CLAUDE.md i adon-infotech och adon-crm:** stryk "IMPORTANT/MUST", stryk "dubbelkolla alltid" och ersätt steglistor med mål + klarkriterier + skäl. Lägg till "gäller när …, eftersom …" på varje kvarvarande regel. Kör `/doctor prompt-audit`.
 - **Se över /kort-flödet och skills:** tvingar flödet fram en granskningsagent efter varje steg? Byt i så fall till en enda slutkontroll mot kortets acceptanskriterier.
 - **Subagenter:** beskriv när det lönar sig att delegera (t.ex. bred kodsökning) i stället för att alltid delegera.
 - **Schemalagda uppgifter**, som just den här insamlaren: visa verklig tids- och tokenbudget och låt Claude rapportera blockerare i stället för att tyst misslyckas.

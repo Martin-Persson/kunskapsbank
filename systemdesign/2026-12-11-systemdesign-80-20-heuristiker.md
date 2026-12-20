@@ -57,4 +57,4 @@ Typiska intervjuområden: sök, geodata, sociala flöden, bokningssystem, platsd
 
 - **Granskningschecklista i /kort-flödet:** be Claude identifiera signalerna i en ny funktion ("många skrivningar med toppar?", "retries?", "samtidiga ändringar av samma dokument?") och föreslå mönster från tabellen.
 - **adon-crm:** samtidiga ändringar av avtal/krediter → optimistisk låsning; externa webhooks → idempotensnycklar.
-- **Navigator:** stora kampanjimporter → kö + chunking; dashboards → cache.
+- **adon-crm:** stora kundimporter → kö + chunking; översikter och rapporter → cache.

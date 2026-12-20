@@ -41,6 +41,6 @@ Russell Jones på Teleport beskrev den 6 december 2026 hur de hittade och fixade
 
 ## Så kan Martin använda det
 
-- **Budget- och kampanjlogiken i Navigator** (budgetsteg, kanaler som aktiveras vid trösklar, dagar som följer budgeten) är en tillståndsmaskin med kantfall. Ett fast-check-test som slumpar sekvenser av budget- och kanaländringar och kontrollerar regler som "dagar återhämtar sig när budgeten höjs" eller "aldrig under minsta dagsbudget" hade fångat sådant som Codex-granskningen hittade manuellt.
+- **Statusflöden i adon-crm** (t.ex. lead → kund → avslutad, eller ärenden som byter status och ägare) är tillståndsmaskiner med kantfall. Ett fast-check-test som slumpar sekvenser av statusbyten och kontrollerar regler som "en avslutad kund kan inte få nya aktiva ärenden" eller "ett aktivt ärende har alltid en ansvarig" fångar kantfall som annars bara hittas vid manuell granskning.
 - **Krediter och avtal i adon-crm**, till exempel krediter som ska låsas upp först vid avtalsstart: modellera tillstånden och testa slumpade ordningar av "skapa avtal", "starta", "lås upp manuellt" och "förbruka".
 - **Låt Claude Code skriva testet:** be den först beskriva systemet som en tillståndsmaskin och sedan skriva ett fast-check-test med `fc.commands()`.

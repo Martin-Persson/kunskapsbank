@@ -39,7 +39,7 @@ En nedskalad variant för ett mindre team (egen tolkning, inte från artikeln):
 
 ## Så kan Martin använda det
 
-- **Före kampanjtoppar** (t.ex. Black Friday för Navigator-kunder): gör ett manuellt "två instanser i stället för fyra"-test under normal trafik och se om Next.js-servern och MongoDB-anslutningspoolen klarar det.
+- **Före trafiktoppar** (t.ex. månadsskiften eller kampanjer hos kunderna i adon-infotech och adon-crm): gör ett manuellt "två instanser i stället för fyra"-test under normal trafik och se om Next.js-servern och MongoDB-anslutningspoolen klarar det.
 - **Avbrottskriterier i förväg** är den viktigaste lärdomen även utan automatisering: skriv ner dem i runbooken innan testet.
 - **Kölatens som tidig signal:** i Node motsvaras det av event loop-lag – lägg till det som mätvärde i övervakningen.
 - **Utgångsdatum på temporära ändringar** (feature flags, dränerade instanser, nedskalningar) med larm om de lever kvar – en enkel regel att införa i CI/infra.

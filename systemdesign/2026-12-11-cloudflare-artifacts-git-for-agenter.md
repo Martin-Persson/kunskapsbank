@@ -55,7 +55,7 @@ Prissättning enligt inlägget:
 ## Så kan Martin använda det
 
 - **Mönstret "en isolerad enhet per tenant"** (ett Durable Object eller en SQLite per kund/repo) är värt att ha i bakhuvudet för adon-crm: serialiserade skrivningar per kund löser många samtidighetsproblem utan lås. I MongoDB motsvaras det närmast av att hålla skrivningar per tenant i ett dokument/kollektion med optimistisk låsning.
-- **Strömma i stället för att buffra** vid importer och exporter (t.ex. stora CSV-importer i Navigator): Web Streams i Node/Next.js route handlers håller minnet konstant.
+- **Strömma i stället för att buffra** vid importer och exporter (t.ex. stora CSV-importer av kunddata i adon-crm): Web Streams i Node/Next.js route handlers håller minnet konstant.
 - **Feature flag per operation vid motorbyte** är ett bra sätt att byta implementation (t.ex. ny kampanjberäkning) med möjlighet att backa direkt.
 - **Kortlivade, scopade tokens för agenter:** samma princip bör gälla när Claude Code eller CI-agenter får åtkomst till repon och databaser – se [Workload Authorization Grant](../claude/2026-12-10-workload-authorization-grant.md).
 - Relaterat: [Cloudflare cf CLI för agenter](../devops/2026-12-10-cloudflare-cf-cli-for-agenter.md).

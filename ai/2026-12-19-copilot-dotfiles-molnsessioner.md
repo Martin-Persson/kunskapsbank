@@ -52,6 +52,6 @@ Tillgängligt på github.com och GitHub Enterprise Cloud. GHES får stöd i vers
 
 ## Så kan Martin använda det
 
-- **Samma mönster för Claude Code:** håll personliga skills och agenter (t.ex. `navigator-kortflode`-flödet och egna granskningsagenter) i ett eget privat dotfiles-repo som symlänkas till `~/.claude/skills` och `~/.claude/agents`. Då följer de med till nya maskiner och molnmiljöer. SKILL.md-formatet är i stort sett detsamma hos Copilot och Claude, så samma skill kan läggas i båda katalogerna.
+- **Samma mönster för Claude Code:** håll personliga skills och agenter (t.ex. kortflödes-skillen för /kort och egna granskningsagenter) i ett eget privat dotfiles-repo som symlänkas till `~/.claude/skills` och `~/.claude/agents`. Då följer de med till nya maskiner och molnmiljöer. SKILL.md-formatet är i stort sett detsamma hos Copilot och Claude, så samma skill kan läggas i båda katalogerna.
 - **Håll isär personligt och projektgemensamt:** det som hela teamet ska följa i adon-infotech eller adon-crm (kodstil, testkrav, PR-regler) hör hemma i repots CLAUDE.md eller `.github/copilot-instructions.md`. Personliga vanor hör hemma i dotfiles.
 - Om teamet blandar Copilot och Claude Code: skriv en gemensam skill en gång och generera båda katalogstrukturerna med ett litet skript.

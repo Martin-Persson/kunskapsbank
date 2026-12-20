@@ -33,6 +33,6 @@ Reilly Wood, som jobbar på en stor MCP-server, skrev den 8 december 2026 om hur
 
 ## Så kan Martin använda det
 
-- **Om ADON bygger en egen MCP-server**, till exempel för Navigator-data eller CRM:et: designa enkla verktyg som speglar befintliga API:er och returnerar ren JSON, i stället för få "Franken-verktyg". Det fungerar bra både idag och när code mode på klienten slår igenom.
+- **Om ADON bygger en egen MCP-server**, till exempel för adon-crm eller adon-infotech-projektets data: designa enkla verktyg som speglar befintliga API:er och returnerar ren JSON, i stället för få "Franken-verktyg". Det fungerar bra både idag och när code mode på klienten slår igenom.
 - **Ingen egen sandlåda.** För ett litet team är server-side code mode sannolikt för dyrt att bygga och underhålla. Satsa på enkla verktyg och låt Claude Code sköta kombinationen.
 - **Tänk på resultatstorleken i stället för antalet verktyg.** Returnera filtrerbar data med paginering, så att agenten inte drunknar i stora svar.

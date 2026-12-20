@@ -38,7 +38,7 @@ Tim Gilboy (produktchef på tldraw, 10 dec 2026) beskriver hur de byggde minst t
 
 ## Så kan Martin använda det
 
-- **Designlärdom för egna MCP-servrar** (t.ex. ett MCP-gränssnitt mot Navigator eller adon-crm): ta reda på var den tunga körmiljön redan finns. Om logiken bara går att köra i UI:t, låt agenten gå via användarens session i stället för att starta en egen headless-webbläsare.
+- **Designlärdom för egna MCP-servrar** (t.ex. ett MCP-gränssnitt mot adon-crm eller adon-infotech): ta reda på var den tunga körmiljön redan finns. Om logiken bara går att köra i UI:t, låt agenten gå via användarens session i stället för att starta en egen headless-webbläsare.
 - **Mät latens per verktygsanrop, inte per uppgift.** Ett läsanrop på 2 s är okej; tjugo ändringar à 2 s är det inte. Gör verktygen grövre (en "batch-ändring" i stället för många små) om rundresorna dominerar.
 - **Kontrollera dolda antaganden** i realtids- och synkkod (fokus, `requestAnimationFrame`, synlighet) när agenter ska kunna ändra data i bakgrunden – samma sak gäller React-appar som pausar polling när fliken är dold.
 - **Börja med läsverktyg** om skrivningar är riskabla, och lägg till skrivning när latens och säkerhet är lösta.
