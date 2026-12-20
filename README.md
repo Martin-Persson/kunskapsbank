@@ -27,6 +27,7 @@ Mappar skapas först när de behövs.
 
 ### Veckosammanfattningar
 
+- [Vecka 51 (14–20 dec 2026)](veckor/2026-W51.md)
 - [Vecka 50 (7–13 dec 2026)](veckor/2026-W50.md)
 
 ### Anteckningar per ämne
@@ -55,6 +56,7 @@ Mappar skapas först när de behövs.
 - [Officiellt Rust-SDK för Claude API (beta)](claude/2026-12-17-claude-rust-sdk.md) (2026-12-17)
 - [Quick write i Claude Desktop och röstdiktering i Claude Code](claude/2026-12-18-quick-write-och-rostdiktering.md) (2026-12-18)
 - [Whiteboard – visuell granskning av agentskriven kod (Claude Code-plugin)](claude/2026-12-19-whiteboard-visuell-kodgranskning.md) (2026-12-19)
+- [Claude Code changelog vecka 51 (2.1.347–2.1.353) + Claude Platform](claude/2026-12-20-claude-code-changelog.md) (2026-12-20)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
