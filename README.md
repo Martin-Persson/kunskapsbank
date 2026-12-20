@@ -127,7 +127,7 @@ Mappar skapas först när de behövs.
 - [Var oenig med AI för att använda den väl (Goedecke)](arbetssatt/2026-12-17-var-oenig-med-ai.md) (2026-12-17)
 - [Kent Beck – mastery och AI som låter dig lära dig](arbetssatt/2026-12-17-kent-beck-mastery-ai.md) (2026-12-17)
 - [Angie Jones om AI-agenter på Block – adoption utan autonomi gav ingen fart](arbetssatt/2026-12-20-angie-jones-ai-agenter-block.md) (2026-12-20)
-- [fast.ai – att hitta rätt problem är svårare än att lösa det](arbetssatt/2026-12-20-fastai-problem-finding.md) (2026-12-20)
+- [fast.ai (Rachel Thomas) – AI undergräver forskningen om problemlösning](arbetssatt/2026-12-20-fastai-problem-finding.md) (2026-12-20)
 
 ### Dagbok
 
