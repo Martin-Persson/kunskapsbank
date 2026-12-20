@@ -72,3 +72,5 @@ En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 <20261218125929.3.c34c63520f003748@mg-d1.substack.com> | 2026-12-18 | The Business Engineer | The AI Supercycle in 2027 (affärsinnehåll, överhoppat)
 <20261218141126.3.915c00a6e61879bc.iwvwiizy@mg1.substack.com> | 2026-12-18 | Refactoring | Presentkortspåminnelse (överhoppat)
 <20261219135926.3.022856dad0ecb18b@mg-d0.substack.com> | 2026-12-19 | The Business Engineer | This Week in the AI Supercycle (affärsinnehåll, överhoppat)
+<010f01a2944dbd01-230a1820-efab-4610-bb87-055a61efede4-000000@us-east-2.amazonses.com> | 2026-12-20 | AlphaSignal | How Looped Transformers Are Reshaping Local AI
+<20261220135926.3.71dce1c07e2fc7e8@mg2.substack.com> | 2026-12-20 | The Business Engineer | The People Map of AI (affärsinnehåll, överhoppat)

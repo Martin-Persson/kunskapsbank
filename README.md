@@ -57,6 +57,7 @@ Mappar skapas först när de behövs.
 - [Quick write i Claude Desktop och röstdiktering i Claude Code](claude/2026-12-18-quick-write-och-rostdiktering.md) (2026-12-18)
 - [Whiteboard – visuell granskning av agentskriven kod (Claude Code-plugin)](claude/2026-12-19-whiteboard-visuell-kodgranskning.md) (2026-12-19)
 - [Claude Code changelog vecka 51 (2.1.347–2.1.353) + Claude Platform](claude/2026-12-20-claude-code-changelog.md) (2026-12-20)
+- [evals-skills – skills som låter kodagenten bygga evals (Hamel Husain & Shreya Shankar)](claude/2026-12-20-evals-skills-hamel.md) (2026-12-20)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
@@ -74,6 +75,7 @@ Mappar skapas först när de behövs.
 - [Lies, Damned Lies, and AI Benchmarks – läs tracesen (Hamel Husain)](ai/2026-12-19-ai-benchmarks-ljuger.md) (2026-12-19)
 - [Opik – öppen tracing och evals för LLM-appar](ai/2026-12-19-opik-llm-observability.md) (2026-12-19)
 - [GitHub Copilot – personliga skills och agenter i molnsessioner via dotfiles](ai/2026-12-19-copilot-dotfiles-molnsessioner.md) (2026-12-19)
+- [Looped transformers – mer resonemang per GB VRAM (Inkling 2 Mini, Dory 1.0 4B)](ai/2026-12-20-looped-transformers-lokal-ai.md) (2026-12-20)
 
 #### utveckling/
 - [React-ramverk: overhead, Next.js App Router](utveckling/2026-12-10-react-ramverk-overhead-nextjs.md) (2026-12-10)
@@ -89,6 +91,7 @@ Mappar skapas först när de behövs.
 - [TypeScript 7.1 – import attributes, nytt kompilator-API, upp till 2x snabbare](utveckling/2026-12-18-typescript-7-1.md) (2026-12-18)
 - [Safari 27.3 – Temporal, CSS @function, popover="hint" och dialog closedby](utveckling/2026-12-18-safari-27-3-temporal-css-function-popover-hint.md) (2026-12-18)
 - [TanStack Hotkeys 1.0 – kortkommandon som fungerar på alla layouter](utveckling/2026-12-19-tanstack-hotkeys-1-0.md) (2026-12-19)
+- [Logfire Frontend Observability – klick, Web Vitals och backend i ett trace (Next.js)](utveckling/2026-12-20-logfire-frontend-observability.md) (2026-12-20)
 
 #### testning/
 - [Formella metoder + property-based testing](testning/2026-12-10-formella-metoder-property-based-testing.md) (2026-12-10)
@@ -123,9 +126,12 @@ Mappar skapas först när de behövs.
 - [Podium of errors – årets tre värsta misstag](arbetssatt/2026-12-16-podium-of-errors.md) (2026-12-16)
 - [Var oenig med AI för att använda den väl (Goedecke)](arbetssatt/2026-12-17-var-oenig-med-ai.md) (2026-12-17)
 - [Kent Beck – mastery och AI som låter dig lära dig](arbetssatt/2026-12-17-kent-beck-mastery-ai.md) (2026-12-17)
+- [Angie Jones om AI-agenter på Block – adoption utan autonomi gav ingen fart](arbetssatt/2026-12-20-angie-jones-ai-agenter-block.md) (2026-12-20)
+- [fast.ai – att hitta rätt problem är svårare än att lösa det](arbetssatt/2026-12-20-fastai-problem-finding.md) (2026-12-20)
 
 ### Dagbok
 
+- [2026-12-20](dagbok/2026-12-20.md)
 - [2026-12-19](dagbok/2026-12-19.md)
 - [2026-12-18](dagbok/2026-12-18.md)
 - [2026-12-17](dagbok/2026-12-17.md)
