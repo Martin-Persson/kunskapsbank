@@ -7,7 +7,7 @@ taggar: [preview-miljo, staging, ci, pr-review, vercel, mongodb]
 relevans: medel
 ---
 
-Läst: hela mejlets avsnitt. Mejlet hänvisar till en fördjupning, "Do You Need Staging in 2026?", som sökningen inte hittade. Den äldre versionen från 2022, <https://refactoring.fm/p/do-you-need-staging>, ligger bakom betalvägg och lästes bara i den öppna inledningen.
+Läst: hela mejlets avsnitt och, vid ett nytt försök samma kväll, den öppna delen av [Do You Need Staging in 2026?](https://refactoring.fm/p/do-you-need-staging-in-2026) (7 okt 2026). Den har betalvägg från avsnittet "What still holds", så resonemanget om vad AI ändrar, skydden före merge, previewmiljöerna och slutchecklistan är inte lästa. Artikeln är sponsrad av Upsun. Även 2022 års version, <https://refactoring.fm/p/do-you-need-staging>, har betalvägg efter inledningen.
 
 ## Sammanfattning
 
@@ -18,7 +18,9 @@ Luca Rossi menar att delad staging blir en flaskhals när AI ökar antalet ändr
 - **Nära produktion**, utan att låtsas vara samma sak. Den ska fånga sådant CI missar, som dataintegration och samspel mellan tjänster.
 - **Komplement till flaggor och canary.** Preview minskar risken före merge, gradvis utrullning efter.
 - **Lätt att skapa och kasta.** Krånglar det slutar folk använda den.
-- **Staging håller sällan måttet** (2022-artikeln): de flesta sparar in på data och infrastruktur, och då missas just de fel den skulle fånga.
+- **Staging håller sällan måttet** (2022, upprepat 2026): de flesta sparar in på data och infrastruktur, och då missas just de fel den skulle fånga.
+- **Staging gör releaser långsammare:** man väntar, klumpar ihop ändringar, deployar bara på förmiddagar och bråkar om vems ändring som förstörde.
+- **Alternativet från 2022:** små diffar, starka automatiska tester, feature flags, gradvis utrullning och bra observability i produktion. Till det kommer previewlänkar och molnbaserade utvecklingsmiljöer.
 - **Delad staging kan finnas kvar** för reglerad data eller svåra migreringar, men som val och inte som grind.
 
 ## Konkret: för Next.js och MongoDB
