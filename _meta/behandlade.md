@@ -74,3 +74,12 @@ En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 <20261219135926.3.022856dad0ecb18b@mg-d0.substack.com> | 2026-12-19 | The Business Engineer | This Week in the AI Supercycle (affärsinnehåll, överhoppat)
 <010f01a2944dbd01-230a1820-efab-4610-bb87-055a61efede4-000000@us-east-2.amazonses.com> | 2026-12-20 | AlphaSignal | How Looped Transformers Are Reshaping Local AI
 <20261220135926.3.71dce1c07e2fc7e8@mg2.substack.com> | 2026-12-20 | The Business Engineer | The People Map of AI (affärsinnehåll, överhoppat)
+<6b282760222a5_1124e58137115@162.55.172.140-104a86843e39.mail> | 2026-12-20 | Leadership in Tech | LT#374 What is a manager for?
+<6b282aaf324d2_119aa68166239@162.55.172.140-104a86843e39.mail> | 2026-12-20 | Programming Digest | PD#708 Principles of loop engineering
+<20261221110151.3.7579709a6cbad505@mg1.substack.com> | 2026-12-21 | Refactoring | Previews, linters, and weekly readings!
+<010001a298a21ebc-fec3f9b5-b315-4945-b5b7-e3189a84f3d3-000000@email.amazonses.com> | 2026-12-21 | TLDR DevOps | Kubernetes 1.38 ☸️, Post-Quantum SSH 🔐, Discord Load Shedding 🚦
+<010001a298abcde0-6fee13fb-5754-4ecc-96cd-c582b60ce73b-000000@email.amazonses.com> | 2026-12-21 | TLDR Dev | Big AI vs open models 🔓, bugs in a verified parser 🐛, coding blind at 910 WPM 🎧
+<20261221125933.3.1a30e60f9e0b4b30@mg2.substack.com> | 2026-12-21 | The Business Engineer | Set Up Your Personal Business Engineer (affärsinnehåll, överhoppat)
+<ttDdLld0SxG5zkfN3t3aiA@geopod-ismtpd-81> | 2026-12-21 | Forward Future | When Tokens Start Looking Like Salaries
+<010f01a29914ea2d-29dff9fc-c67d-47e7-9925-a7762717d85d-000000@us-east-2.amazonses.com> | 2026-12-21 | AlphaSignal | OpenAI sees your screen now—15 voices, zero extra tokens used
+<010001a29932f977-71411b64-5cfe-4b98-ada9-98dc26bc83f4-000000@email.amazonses.com> | 2026-12-21 | TLDR AI | Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥

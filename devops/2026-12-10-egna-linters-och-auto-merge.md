@@ -39,6 +39,8 @@ Swizec Tellers team drunknade i kodgranskning. En låg-risk-PR tog cirka 20 timm
 - Lägg lintern i CI och i pre-push, så att agenten kör den själv innan den pushar.
 - Gör en kostnadstrappa för automatiska fixar: deterministisk fix (`eslint --fix`, codemods) först, billig modell sedan, och dyr modell bara när avsikten är tydlig.
 
+**Samma tumregel från OpenAI (tillagt 2026-12-21):** Charlie Guo säger i Refactoring (21 dec 2026) att om du gång på gång säger emot modellen om samma misstag ska det bli en linterregel, inte en skill-instruktion. Tester, linters och Playwright-bilder jämförda med Figma är de hårda gränserna; skills och prompter är den mjuka vägledningen. Pyn skriver dessutom lintfelen som prompter och kör dem vid varje filskrivning, se [loop engineering](../claude/2026-12-21-principer-for-loop-engineering.md).
+
 ## Begränsningar
 
 - Kriterierna för auto-merge beskrivs inte i detalj.

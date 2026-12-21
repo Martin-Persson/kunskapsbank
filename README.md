@@ -61,6 +61,8 @@ Mappar skapas först när de behövs.
 - [Claude Code changelog vecka 51 (2.1.347–2.1.353) + Claude Platform](claude/2026-12-20-claude-code-changelog.md) (2026-12-20)
 - [evals-skills – skills som låter kodagenten bygga evals (Hamel Husain & Shreya Shankar)](claude/2026-12-20-evals-skills-hamel.md) (2026-12-20)
 - [Samlat förslag – AGENTS.md/CLAUDE.md för adon-infotech och adon-crm](claude/2026-12-20-claude-md-forslag-adon.md) (2026-12-20)
+- [Principer för loop engineering – nio regler för stabila agentloopar](claude/2026-12-21-principer-for-loop-engineering.md) (2026-12-21)
+- [TasteLab – visuell feedback på skisser innan agenten skriver UI-kod](claude/2026-12-21-tastelab-ui-riktning-fore-kod.md) (2026-12-21)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
@@ -79,6 +81,9 @@ Mappar skapas först när de behövs.
 - [Opik – öppen tracing och evals för LLM-appar](ai/2026-12-19-opik-llm-observability.md) (2026-12-19)
 - [GitHub Copilot – personliga skills och agenter i molnsessioner via dotfiles](ai/2026-12-19-copilot-dotfiles-molnsessioner.md) (2026-12-19)
 - [Looped transformers – mer resonemang per GB VRAM (Inkling 2 Mini, Dory 1.0 4B)](ai/2026-12-20-looped-transformers-lokal-ai.md) (2026-12-20)
+- [incident.io – evals för en dataagent, 94 % av felen såg friska ut](ai/2026-12-21-incident-io-evals-dataagent.md) (2026-12-21)
+- [Vilket språk passar Claude Code bäst? JavaScript mot TypeScript](ai/2026-12-21-programsprak-for-claude-code.md) (2026-12-21)
+- [NVIDIA NOCA – fem kontroller utanför modellen](ai/2026-12-21-nvidia-noca-fem-kontroller.md) (2026-12-21)
 
 #### utveckling/
 - [React-ramverk: overhead, Next.js App Router](utveckling/2026-12-10-react-ramverk-overhead-nextjs.md) (2026-12-10)
@@ -91,10 +96,11 @@ Mappar skapas först när de behövs.
 - [HTTP Cache-Control efter deploy – 1 av 8 uppsättningar höll](utveckling/2026-12-15-http-cache-control-efter-deploy.md) (2026-12-15)
 - [Astryx – Metas React-designsystem med MCP](utveckling/2026-12-15-astryx-designsystem-mcp.md) (2026-12-15)
 - [Konkatenera inte översatta strängar](utveckling/2026-12-16-konkatenera-inte-oversatta-strangar.md) (2026-12-16)
-- [TypeScript 7.1 – import attributes, nytt kompilator-API, upp till 2x snabbare](utveckling/2026-12-18-typescript-7-1.md) (2026-12-18)
+- [TypeScript 7.1 – import attributes, nytt kompilator-API, upp till 2x snabbare](utveckling/2026-12-18-typescript-7-1.md) (2026-12-18, uppdaterad 2026-12-21)
 - [Safari 27.3 – Temporal, CSS @function, popover="hint" och dialog closedby](utveckling/2026-12-18-safari-27-3-temporal-css-function-popover-hint.md) (2026-12-18)
 - [TanStack Hotkeys 1.0 – kortkommandon som fungerar på alla layouter](utveckling/2026-12-19-tanstack-hotkeys-1-0.md) (2026-12-19)
 - [Logfire Frontend Observability – klick, Web Vitals och backend i ett trace (Next.js)](utveckling/2026-12-20-logfire-frontend-observability.md) (2026-12-20)
+- [Fin flyttade 2 miljoner rader Ember till React](utveckling/2026-12-21-fin-react-i-ember-migrering.md) (2026-12-21)
 
 #### testning/
 - [Formella metoder + property-based testing](testning/2026-12-10-formella-metoder-property-based-testing.md) (2026-12-10)
@@ -106,6 +112,7 @@ Mappar skapas först när de behövs.
 #### systemdesign/
 - [Cloudflare Artifacts – Git för agenter](systemdesign/2026-12-11-cloudflare-artifacts-git-for-agenter.md) (2026-12-11)
 - [80/20 i systemdesign – heuristiker](systemdesign/2026-12-11-systemdesign-80-20-heuristiker.md) (2026-12-11)
+- [Discord – släpp rätt trafik först vid överlast](systemdesign/2026-12-21-discord-load-shedding.md) (2026-12-21)
 
 #### devops/
 - [Egna linters, auto-fix-bot och auto-merge](devops/2026-12-10-egna-linters-och-auto-merge.md) (2026-12-10)
@@ -121,6 +128,7 @@ Mappar skapas först när de behövs.
 - [Hemlighetshantering – från .env till Vault](devops/2026-12-17-secrets-management-vault.md) (2026-12-17)
 - [Redis CI-intrång – kapade GitHub-konton dumpade hemligheter via workflows](devops/2026-12-18-redis-ci-intrang-github-tokens.md) (2026-12-18)
 - [Plattformen måste redovisa vad agenterna gör (CNCF)](devops/2026-12-18-plattformen-maste-redovisa-agenternas-handlingar.md) (2026-12-18)
+- [En previewmiljö per PR i stället för delad staging](devops/2026-12-21-preview-miljo-per-pr.md) (2026-12-21)
 
 #### arbetssatt/
 - [Build trap – Melissa Perri (Refactoring)](arbetssatt/2026-12-11-build-trap-melissa-perri.md) (2026-12-11)
@@ -131,9 +139,12 @@ Mappar skapas först när de behövs.
 - [Kent Beck – mastery och AI som låter dig lära dig](arbetssatt/2026-12-17-kent-beck-mastery-ai.md) (2026-12-17)
 - [Angie Jones om AI-agenter på Block – adoption utan autonomi gav ingen fart](arbetssatt/2026-12-20-angie-jones-ai-agenter-block.md) (2026-12-20)
 - [fast.ai (Rachel Thomas) – AI undergräver forskningen om problemlösning](arbetssatt/2026-12-20-fastai-problem-finding.md) (2026-12-20)
+- [Läget för agentic engineering och Warps merge-risk-skill](arbetssatt/2026-12-21-laget-for-agentic-engineering-merge-risk.md) (2026-12-21)
+- [Kent Beck – flow kräver korta agentturer](arbetssatt/2026-12-21-kent-beck-flow-korta-agentturer.md) (2026-12-21)
 
 ### Dagbok
 
+- [2026-12-21](dagbok/2026-12-21.md)
 - [2026-12-20](dagbok/2026-12-20.md)
 - [2026-12-19](dagbok/2026-12-19.md)
 - [2026-12-18](dagbok/2026-12-18.md)
