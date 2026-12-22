@@ -83,3 +83,12 @@ En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 <ttDdLld0SxG5zkfN3t3aiA@geopod-ismtpd-81> | 2026-12-21 | Forward Future | When Tokens Start Looking Like Salaries
 <010f01a29914ea2d-29dff9fc-c67d-47e7-9925-a7762717d85d-000000@us-east-2.amazonses.com> | 2026-12-21 | AlphaSignal | OpenAI sees your screen now—15 voices, zero extra tokens used
 <010001a29932f977-71411b64-5cfe-4b98-ada9-98dc26bc83f4-000000@email.amazonses.com> | 2026-12-21 | TLDR AI | Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥
+<20261222011330.01782c439b0fb360@email.claude.com> | 2026-12-22 | Claude Team (Inkorg) | Introducing Claude Opus 5.6 and Claude Sonnet 5.6
+<010001a29e39df12-0f86a4e7-82e9-4087-8f3b-ab9fe29d5686-000000@email.amazonses.com> | 2026-12-22 | TLDR AI | Opus 5.6, OpenAI Voyager, GPT-6.2 Cyber
+<010001a29dc06edd-3f1f3145-11d3-4869-8369-8992d6947334-000000@email.amazonses.com> | 2026-12-22 | TLDR Dev | Claude Opus & Sonnet 5.6, Antigravity mobile, generalists
+<010f01a29e64e443-51884386-aaf4-4a3a-8de2-2a65e465905d-000000@us-east-2.amazonses.com> | 2026-12-22 | AlphaSignal | GPT-Ada $100M → $28M
+<vMRDYZtDRvCKi4AqLC_AlA@geopod-ismtpd-7> | 2026-12-22 | Forward Future | 25 Use Cases for OpenAI's Skydive
+<20261222123051.3.d730e2b722cdf231@mg-d0.substack.com> | 2026-12-22 | System Design Newsletter | 10 Essential AI Evaluation Concepts
+<20261222142228.3.76a7fe839e8320fc@mg2.substack.com> | 2026-12-22 | Tidy First? (Kent Beck, Inkorg) | Human Need: Significance
+<20261222135930.3.ec5bb157dfdd59e6@mg-d0.substack.com> | 2026-12-22 | The Business Engineer | Who's Hiring in AI? (affärsinnehåll, överhoppat)
+<20261222161206.3.264291892a3fe1f3@mg1.substack.com> | 2026-12-22 | Refactoring | Enkät (överhoppat)
