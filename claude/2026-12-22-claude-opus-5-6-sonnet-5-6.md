@@ -7,7 +7,7 @@ taggar: [claude, claude-api, modeller, migrering, preserved-thinking, structured
 relevans: hög
 ---
 
-Lästa sidor: Anthropics lanseringssida, [migreringsguiden för Opus 5.6](https://platform.claude.com/docs/en/models/opus-5-6/migration-guide), [What's new in Claude Opus 5.6](https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6) och [Preserved thinking](https://platform.claude.com/docs/en/build-with-claude/preserved-thinking). Lanseringssidan och migreringsguiden lästes till ungefär hälften ordagrant, resten via sammanfattning; uppgifter som bara kom därifrån är markerade *(sammanfattning)*. Sidan om prefixkontroller (`/preserved-thinking/prefix-checks`) gick inte att hämta, så den fullständiga listan över vad som utlöser 400-felet saknas.
+Lästa sidor: Anthropics lanseringssida, [migreringsguiden för Opus 5.6](https://platform.claude.com/docs/en/models/opus-5-6/migration-guide), [What's new in Claude Opus 5.6](https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6) och [Preserved thinking](https://platform.claude.com/docs/en/build-with-claude/preserved-thinking). Lanseringssidan och migreringsguiden lästes till ungefär hälften ordagrant, resten via sammanfattning; uppgifter som bara kom därifrån är markerade *(sammanfattning)*. Sidan om [prefixkontroller](https://platform.claude.com/docs/en/build-with-claude/preserved-thinking/prefix-checks) gick inte att hämta första gången men lästes i ett nytt försök samma dag. Undersidorna om hur man åtgärdar felet lästes inte.
 
 ## Sammanfattning
 
@@ -62,12 +62,21 @@ Svar kan börja med thinking-block och thinking-tokens räknas mot `max_tokens` 
 
 ### Preserved thinking
 
-Ett thinking-block är bundet till allt som kom före det: system, tools och alla tidigare meddelanden. Ändrar du något av det och skickar tillbaka blocket kan du få 400 ("bound to a different conversation"). Utlösare enligt de lästa sidorna:
+Ett thinking-block är bundet till allt som kom före det: `system`, `tools` och alla tidigare meddelanden. Modellen sparar ett fingeravtryck av prefixet i blockets `signature`, och varje block kontrolleras mot sitt eget fingeravtryck. Kontrollen tittar bara på innehåll, inte på sessioner, ID:n eller användare. Den liknar prompt caching, men en ändring gör tänkandet efter den ogiltigt i stället för att bara missa cachen. Ändrar du något i prefixet och skickar tillbaka blocket får du 400 ("bound to a different conversation"), och felet pekar ut det första ogiltiga blocket.
 
-- ändra systemprompt, verktygslista eller ett tidigare meddelande mellan anrop
-- redigera, flytta eller delvis ta bort thinking-block, eller utelämna ett tomt block
-- en MCP-server som ändrar sin verktygslista (om den inte är låst)
-- ändra ett verktygs schema
+**Detta får kontrollen att fallera** (enligt sidan om prefixkontroller):
+
+- Varje ändring av `system`, även ett datum, ett läge eller en instruktionsfil som byggs in på nytt.
+- Varje ändring av `tools`: lägga till eller ta bort ett verktyg, skriva om det, eller ett verktyg som tillkommer när en MCP-server ansluter. Det räcker med ett ord i en verktygsbeskrivning.
+- Att ändra, infoga, flytta eller ta bort ett tidigare meddelande oavsett roll, även text före ett thinking-block i samma meddelande.
+- Att ta bort eller flytta thinking-block *i mitten*. Det du skickar måste vara en obruten följd: du får utelämna de äldsta, de nyaste eller alla, men inte ett i mitten.
+- Att korta, slå ihop eller sammanfatta äldre turer och behålla de senaste oförändrade. Låt i stället API:t skriva sammanfattningen (compaction), eller ta bort tänkandet från de behållna turerna.
+- Att hoppa över thinking-block med tom text. Skicka varje assistentsvar tillbaka exakt som det kom.
+- Med MCP-connectorn måste varje servers verktygslista låsas.
+
+**Detta räknas inte:** `model`, `effort`, `max_tokens`, `tool_choice`, `metadata`, `thinking.display` och övriga parametrar; JSON-formatering och nyckelordning (API:t jämför tolkad JSON); `cache_control`-markeringar; ett verktyg med `defer_loading: true` som ännu inte refererats; compaction vid tokentröskel och context editing. Att lägga till nya meddelanden sist ändrar inget tidigare och är det sidan rekommenderar.
+
+**Vilka modeller ger 400:** Opus 5.6, Sonnet 5.6, Fable 5.2, Mythos 5.2 och Mythos 5.1. Opus 5.5, Sonnet 5.5, Haiku 5.5 och Fable 5.1 *kan* ge 400 eller i stället inget fel (och debitera ändå). Konton på Bedrock och Google Cloud som började använda Claude 31 augusti 2026 eller senare får 400. Äldre modeller som Opus 5 kör ingen kontroll.
 
 Lösningar: gör historiken *append-only*, lägg nya instruktioner som `role: "system"`-meddelanden där plattformen stöder det, skicka tillbaka varje block på sin plats, lås MCP-verktygslistor. Nödlösning tills koden är fixad:
 
@@ -79,7 +88,18 @@ Lösningar: gör historiken *append-only*, lägg nya instruktioner som `role: "s
 }
 ```
 
-Anropet lyckas då men utan resonemanget i de block som inte matchar (kan ge fler output-tokens). Block är också bundna till kontot/organisationen och tappas tyst om de skickas från ett annat konto. Byter man modell mitt i en konversation tappas Opus 5.6-blocken för den andra modellen men läses igen när man byter tillbaka, så skicka alltid hela historiken.
+Anropet lyckas då men utan resonemanget i de block som inte matchar. De tappade blocken debiteras inte, men det kan ändå bli dyrare eftersom modellen får tänka om. Andra värden: `"error"` ger alltid 400, och utan värde avgör modellen. Inställningen gäller bara det anrop som skickar den; ogiltiga block förblir ogiltiga i senare anrop. Med thinking avstängt ger inställningen 400 på alla modeller. Message Batches är ett undantag: om värdet inte är satt får batch-poster inget fel, och felande block kan tappas tyst.
+
+**Testa och övervaka** (från sidan om prefixkontroller):
+
+- *Test:* ta en konversation med ett thinking-block från en av modellerna ovan, ändra `system`, skicka med beta-headern och utan `prefix_mismatch_behavior`. 400 betyder att ni får fel-varianten. 200 med poster i `input_transformations` betyder att felet släpptes igenom. En tom lista betyder att inget fallerade och att testet inte säger något.
+- *Produktion:* skicka beta-headern utan att sätta värdet och logga `response.input_transformations`. Headern ändrar inte vad modellen får. Varje post ser ut så här:
+
+```json
+{"type": "thinking_mismatch_allowed", "path": "messages.1.content.0", "reason": "prefix_binding_mismatch"}
+```
+
+Det är ett billigt sätt att hitta ställen i koden som skriver om historiken innan felet slår till. Block är också bundna till kontot/organisationen och tappas tyst om de skickas från ett annat konto. Byter man modell mitt i en konversation tappas Opus 5.6-blocken för den andra modellen men läses igen när man byter tillbaka, så skicka alltid hela historiken.
 
 ### Exempelanrop (TypeScript-SDK, efter uppdatering)
 
@@ -105,7 +125,7 @@ Header `server-side-fallback-2026-07-01` och parametern `fallbacks` (lista med t
 ## Begränsningar
 
 - Prisuppgifter, 1M-kontext och `max_tokens`-rekommendationer kom från sammanfattad text; kontrollera på prissidan och modellöversikten.
-- Fullständig lista över prefixkontroller saknas (sidan gick inte att läsa).
+- Hur prefixfel beter sig vid streaming, den exakta feltypen och de detaljerade åtgärdsguiderna står på undersidor som inte lästes.
 - 30 dagars lagring krävs för Opus 5.6, vilket kan vara en fråga för kunddata i adon-crm.
 - Säkerhetsomdirigeringar kan träffa harmlöst arbete (t.ex. kryptografi i vanlig kod).
 
@@ -116,4 +136,5 @@ Header `server-side-fallback-2026-07-01` och parametern `fallbacks` (lista med t
 - **Konversationslogik:** om något av projekten bygger om systemprompten per anrop (t.ex. med dagens datum eller användardata) bryter det preserved thinking. Flytta dynamiska delar till ett nytt `role: "system"`-meddelande sist i stället för att skriva om prompten.
 - **Structured outputs:** lägg en gemensam hjälpfunktion som kollar `stop_reason` och gör ett nytt försök, och använd den överallt i stället för att parsa JSON direkt.
 - **CI:** lägg till ett test som gör ett riktigt anrop med två turer och verktyg mot 5.6 och failar på 400, så att prefixfel fångas innan deploy.
+- **Innan bytet:** slå på beta-headern `thinking-binding-controls-2026-08-01` utan `prefix_mismatch_behavior` i staging och logga `input_transformations`. Varje `thinking_mismatch_allowed`-post pekar ut ett ställe där koden skriver om historiken. Vanliga bovar är dagens datum i systemprompten, verktygslistor som byggs om per anrop och trunkering av gamla meddelanden.
 - Relaterat: [Claude Code-changelog](2026-12-20-claude-code-changelog.md), [Bun 1.5 – Claude Code kör nu AOT-kompilerat](../utveckling/2026-12-22-bun-1-5-aot-compile.md).
