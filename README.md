@@ -65,6 +65,7 @@ Mappar skapas först när de behövs.
 - [TasteLab – visuell feedback på skisser innan agenten skriver UI-kod](claude/2026-12-21-tastelab-ui-riktning-fore-kod.md) (2026-12-21)
 - [Claude Opus 5.6 och Sonnet 5.6 – nyheter och brytande API-ändringar](claude/2026-12-22-claude-opus-5-6-sonnet-5-6.md) (2026-12-22)
 - [Claudes konstitution v2 – roll, karaktär och multiagentregler](claude/2026-12-22-claudes-konstitution-v2.md) (2026-12-22)
+- [Always-on-agenter – fem byggstenar](claude/2026-12-22-always-on-agenter-fem-byggstenar.md) (2026-12-22)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
@@ -134,6 +135,7 @@ Mappar skapas först när de behövs.
 - [Plattformen måste redovisa vad agenterna gör (CNCF)](devops/2026-12-18-plattformen-maste-redovisa-agenternas-handlingar.md) (2026-12-18)
 - [En previewmiljö per PR i stället för delad staging](devops/2026-12-21-preview-miljo-per-pr.md) (2026-12-21)
 - [LeaderboardCoup – 9 100 skadliga skills på skills.sh](devops/2026-12-22-leaderboardcoup-skadliga-skills.md) (2026-12-22)
+- [Claude Security-pluginet – triage, attackyta, PR-granskning](devops/2026-12-22-claude-security-plugin.md) (2026-12-22)
 
 #### arbetssatt/
 - [Build trap – Melissa Perri (Refactoring)](arbetssatt/2026-12-11-build-trap-melissa-perri.md) (2026-12-11)
@@ -146,6 +148,7 @@ Mappar skapas först när de behövs.
 - [fast.ai (Rachel Thomas) – AI undergräver forskningen om problemlösning](arbetssatt/2026-12-20-fastai-problem-finding.md) (2026-12-20)
 - [Läget för agentic engineering och Warps merge-risk-skill](arbetssatt/2026-12-21-laget-for-agentic-engineering-merge-risk.md) (2026-12-21)
 - [Kent Beck – flow kräver korta agentturer](arbetssatt/2026-12-21-kent-beck-flow-korta-agentturer.md) (2026-12-21)
+- [Anthropic – riskstyrd kodgranskning när PR:erna fördubblades](arbetssatt/2026-12-22-anthropic-riskstyrd-kodgranskning.md) (2026-12-22)
 
 ### Dagbok
 
