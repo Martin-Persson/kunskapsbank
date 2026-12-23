@@ -66,6 +66,8 @@ Mappar skapas först när de behövs.
 - [Claude Opus 5.6 och Sonnet 5.6 – nyheter och brytande API-ändringar](claude/2026-12-22-claude-opus-5-6-sonnet-5-6.md) (2026-12-22)
 - [Claudes konstitution v2 – roll, karaktär och multiagentregler](claude/2026-12-22-claudes-konstitution-v2.md) (2026-12-22)
 - [Always-on-agenter – fem byggstenar](claude/2026-12-22-always-on-agenter-fem-byggstenar.md) (2026-12-22)
+- [Claude Projects kan skicka meddelanden till varandra (beta)](claude/2026-12-23-projects-meddelar-varandra.md) (2026-12-23)
+- [Sparade inloggningar för Claudes webbläsaruppgifter (beta)](claude/2026-12-23-sparade-inloggningar-browseruppgifter.md) (2026-12-23)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
@@ -87,6 +89,7 @@ Mappar skapas först när de behövs.
 - [incident.io – evals för en dataagent, 94 % av felen såg friska ut](ai/2026-12-21-incident-io-evals-dataagent.md) (2026-12-21)
 - [Vilket språk passar Claude Code bäst? JavaScript mot TypeScript](ai/2026-12-21-programsprak-for-claude-code.md) (2026-12-21)
 - [NVIDIA NOCA – fem kontroller utanför modellen](ai/2026-12-21-nvidia-noca-fem-kontroller.md) (2026-12-21)
+- [METR granskade Anthropics agentkontroll – övervakningen gick att kringgå](ai/2026-12-23-metr-anthropic-agentkontroll.md) (2026-12-23)
 
 #### utveckling/
 - [React-ramverk: overhead, Next.js App Router](utveckling/2026-12-10-react-ramverk-overhead-nextjs.md) (2026-12-10)
@@ -136,6 +139,9 @@ Mappar skapas först när de behövs.
 - [En previewmiljö per PR i stället för delad staging](devops/2026-12-21-preview-miljo-per-pr.md) (2026-12-21)
 - [LeaderboardCoup – 9 100 skadliga skills på skills.sh](devops/2026-12-22-leaderboardcoup-skadliga-skills.md) (2026-12-22)
 - [Claude Security-pluginet – triage, attackyta, PR-granskning](devops/2026-12-22-claude-security-plugin.md) (2026-12-22)
+- [Prodbench – 36 AI-byggda appar, ingen redo för drift](devops/2026-12-23-prodbench-ai-byggda-appar-launch-blockers.md) (2026-12-23)
+- [CI-byggen ska inte nå hela internet – egress-kontroll](devops/2026-12-23-ci-egress-kontroll.md) (2026-12-23)
+- [Anthropics OSS Scanner – första resultaten och patchkvalitet](devops/2026-12-23-anthropic-oss-scanner-resultat.md) (2026-12-23)
 
 #### arbetssatt/
 - [Build trap – Melissa Perri (Refactoring)](arbetssatt/2026-12-11-build-trap-melissa-perri.md) (2026-12-11)
@@ -149,9 +155,13 @@ Mappar skapas först när de behövs.
 - [Läget för agentic engineering och Warps merge-risk-skill](arbetssatt/2026-12-21-laget-for-agentic-engineering-merge-risk.md) (2026-12-21)
 - [Kent Beck – flow kräver korta agentturer](arbetssatt/2026-12-21-kent-beck-flow-korta-agentturer.md) (2026-12-21)
 - [Anthropic – riskstyrd kodgranskning när PR:erna fördubblades](arbetssatt/2026-12-22-anthropic-riskstyrd-kodgranskning.md) (2026-12-22)
+- [Ett mjukvaruföretag drivet av nio agenter (Jaana Dogan)](arbetssatt/2026-12-23-agentdrivet-mjukvaruforetag-dogan.md) (2026-12-23)
+- [Tolaria – tät loop med agenten vs kanban (Refactoring)](arbetssatt/2026-12-23-tolaria-tat-loop-vs-kanban.md) (2026-12-23)
+- [Det okända produktivitetstaket (James Stanier)](arbetssatt/2026-12-23-stanier-okant-produktivitetstak.md) (2026-12-23)
 
 ### Dagbok
 
+- [2026-12-23](dagbok/2026-12-23.md)
 - [2026-12-22](dagbok/2026-12-22.md)
 - [2026-12-21](dagbok/2026-12-21.md)
 - [2026-12-20](dagbok/2026-12-20.md)

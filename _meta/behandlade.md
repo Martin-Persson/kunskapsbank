@@ -93,3 +93,12 @@ En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 <20261222135930.3.ec5bb157dfdd59e6@mg-d0.substack.com> | 2026-12-22 | The Business Engineer | Who's Hiring in AI? (affärsinnehåll, överhoppat)
 <20261222161206.3.264291892a3fe1f3@mg1.substack.com> | 2026-12-22 | Refactoring | Enkät (överhoppat)
 <20261222165359.3ec79562ed7167af@email.claude.com> | 2026-12-22 | Claude Developer Newsletter (Inkorg) | Claude Opus 5.6, Sonnet 5.6, and more
+<20261222173032.3.657fad2ba5ec88b0@mg2.substack.com> | 2026-12-22 | The Engineering Manager | The unknown upper bound
+<010001a2a2ec2328-c988abcd-c48e-40cb-9f38-bc42e1742f16-000000@email.amazonses.com> | 2026-12-23 | TLDR DevOps | Cloudflare Fights Floods, Smarter Caches, MicroVM Builds
+<010001a2a2f2c810-cf4ed253-543f-409a-965d-7ac432550aad-000000@email.amazonses.com> | 2026-12-23 | TLDR Dev | Inside Gemini's coding comeback, reverse-engineer any site's API
+<20261223125932.3.2603afd83ed1e2b2@mg2.substack.com> | 2026-12-23 | The Business Engineer | The Human-to-Agent Organization (affärsinnehåll, överhoppat)
+<bntM3qloReG--s5ZEiSsgQ@geopod-ismtpd-120> | 2026-12-23 | Forward Future | The Surprising Economics of Aging GPUs
+<010001a2a36dff77-fb1718bb-4a82-4730-8bd8-dadd60cd0bda-000000@email.amazonses.com> | 2026-12-23 | TLDR AI | METR's Anthropic report, Mistral Discovery, Devin on iPhone
+<010f01a2a38fbb5a-e8a6bfb8-c7d2-4036-b9e0-dff496367b97-000000@us-east-2.amazonses.com> | 2026-12-23 | AlphaSignal | Figure's 400-robot lab
+<20261223155416.3.f81d94132404bb24@mg1.substack.com> | 2026-12-23 | Refactoring | Redesigning Tolaria and shipping Android!
+<20261223064000.3.d8f1e520294a9169.rurcar8j@mg-d0.substack.com> | 2026-12-23 | Substack-notiser (Inkorg) | Notissammanställning (överhoppat)
