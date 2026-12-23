@@ -92,3 +92,4 @@ En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 <20261222142228.3.76a7fe839e8320fc@mg2.substack.com> | 2026-12-22 | Tidy First? (Kent Beck, Inkorg) | Human Need: Significance
 <20261222135930.3.ec5bb157dfdd59e6@mg-d0.substack.com> | 2026-12-22 | The Business Engineer | Who's Hiring in AI? (affärsinnehåll, överhoppat)
 <20261222161206.3.264291892a3fe1f3@mg1.substack.com> | 2026-12-22 | Refactoring | Enkät (överhoppat)
+<20261222165359.3ec79562ed7167af@email.claude.com> | 2026-12-22 | Claude Developer Newsletter (Inkorg) | Claude Opus 5.6, Sonnet 5.6, and more
