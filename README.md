@@ -165,6 +165,7 @@ Mappar skapas först när de behövs.
 - [Ett mjukvaruföretag drivet av nio agenter (Jaana Dogan)](arbetssatt/2026-12-23-agentdrivet-mjukvaruforetag-dogan.md) (2026-12-23)
 - [Tolaria – tät loop med agenten vs kanban (Refactoring)](arbetssatt/2026-12-23-tolaria-tat-loop-vs-kanban.md) (2026-12-23)
 - [Det okända produktivitetstaket (James Stanier)](arbetssatt/2026-12-23-stanier-okant-produktivitetstak.md) (2026-12-23)
+- [Hålla ihop projekt när flera agenter jobbar – status, beslut och överlämning i repot](arbetssatt/2026-12-25-halla-ihop-projekt-med-flera-agenter.md) (2026-12-25)
 
 ### Dagbok
 
