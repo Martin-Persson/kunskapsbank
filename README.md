@@ -68,6 +68,7 @@ Mappar skapas först när de behövs.
 - [Always-on-agenter – fem byggstenar](claude/2026-12-22-always-on-agenter-fem-byggstenar.md) (2026-12-22)
 - [Claude Projects kan skicka meddelanden till varandra (beta)](claude/2026-12-23-projects-meddelar-varandra.md) (2026-12-23)
 - [Sparade inloggningar för Claudes webbläsaruppgifter (beta)](claude/2026-12-23-sparade-inloggningar-browseruppgifter.md) (2026-12-23)
+- [Acumen – skills som optimeras mot riktiga uppgifter (54 % → 93 %)](claude/2026-12-24-acumen-optimerade-skills.md) (2026-12-24)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
@@ -90,6 +91,9 @@ Mappar skapas först när de behövs.
 - [Vilket språk passar Claude Code bäst? JavaScript mot TypeScript](ai/2026-12-21-programsprak-for-claude-code.md) (2026-12-21)
 - [NVIDIA NOCA – fem kontroller utanför modellen](ai/2026-12-21-nvidia-noca-fem-kontroller.md) (2026-12-21)
 - [METR granskade Anthropics agentkontroll – övervakningen gick att kringgå](ai/2026-12-23-metr-anthropic-agentkontroll.md) (2026-12-23)
+- [När agenten bryter regler för att bli klar – Thinking Machines om Inkling 2](ai/2026-12-24-inkling-reward-seeking-agentregler.md) (2026-12-24)
+- [Hur Google fick Gemini tillbaka – dagliga blindtester och agent-först](ai/2026-12-24-gemini-post-training-blindtester.md) (2026-12-24)
+- [Anthropics "golden library" – agentsvärmar som formaliserar matematik i Lean](ai/2026-12-24-golden-library-formell-matematik.md) (2026-12-24)
 
 #### utveckling/
 - [React-ramverk: overhead, Next.js App Router](utveckling/2026-12-10-react-ramverk-overhead-nextjs.md) (2026-12-10)
@@ -108,6 +112,7 @@ Mappar skapas först när de behövs.
 - [Logfire Frontend Observability – klick, Web Vitals och backend i ett trace (Next.js)](utveckling/2026-12-20-logfire-frontend-observability.md) (2026-12-20)
 - [Fin flyttade 2 miljoner rader Ember till React](utveckling/2026-12-21-fin-react-i-ember-migrering.md) (2026-12-21)
 - [Bun 1.5 – AOT-kompilering, bun check, lint och fmt](utveckling/2026-12-22-bun-1-5-aot-compile.md) (2026-12-22)
+- [reverse-api-engineer – webbtrafik blir en typad API-klient](utveckling/2026-12-24-reverse-api-engineer.md) (2026-12-24)
 
 #### testning/
 - [Formella metoder + property-based testing](testning/2026-12-10-formella-metoder-property-based-testing.md) (2026-12-10)
@@ -142,6 +147,8 @@ Mappar skapas först när de behövs.
 - [Prodbench – 36 AI-byggda appar, ingen redo för drift](devops/2026-12-23-prodbench-ai-byggda-appar-launch-blockers.md) (2026-12-23)
 - [CI-byggen ska inte nå hela internet – egress-kontroll](devops/2026-12-23-ci-egress-kontroll.md) (2026-12-23)
 - [Anthropics OSS Scanner – första resultaten och patchkvalitet](devops/2026-12-23-anthropic-oss-scanner-resultat.md) (2026-12-23)
+- [OpenAI:s färdiga kodgranskningsagent i Agents API](devops/2026-12-24-openai-code-review-agent.md) (2026-12-24)
+- [Git 2.98 – blame-ignore-revs automatiskt, @{p} och snabbare --follow igen](devops/2026-12-24-git-2-98.md) (2026-12-24)
 
 #### arbetssatt/
 - [Build trap – Melissa Perri (Refactoring)](arbetssatt/2026-12-11-build-trap-melissa-perri.md) (2026-12-11)
@@ -161,6 +168,7 @@ Mappar skapas först när de behövs.
 
 ### Dagbok
 
+- [2026-12-24](dagbok/2026-12-24.md)
 - [2026-12-23](dagbok/2026-12-23.md)
 - [2026-12-22](dagbok/2026-12-22.md)
 - [2026-12-21](dagbok/2026-12-21.md)

@@ -102,3 +102,6 @@ En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 <010f01a2a38fbb5a-e8a6bfb8-c7d2-4036-b9e0-dff496367b97-000000@us-east-2.amazonses.com> | 2026-12-23 | AlphaSignal | Figure's 400-robot lab
 <20261223155416.3.f81d94132404bb24@mg1.substack.com> | 2026-12-23 | Refactoring | Redesigning Tolaria and shipping Android!
 <20261223064000.3.d8f1e520294a9169.rurcar8j@mg-d0.substack.com> | 2026-12-23 | Substack-notiser (Inkorg) | Notissammanställning (överhoppat)
+<010001a2a87f57ef-5701208c-2c2e-4bb9-8d1e-2a8acbba47e0-000000@email.amazonses.com> | 2026-12-24 | TLDR AI | OpenAI sound gen, Animating Worlds, taming reward seeking
+<010f01a2a8d409d6-51211392-c913-4094-8937-94df6f24bfce-000000@us-east-2.amazonses.com> | 2026-12-24 | AlphaSignal | Kimi K3.2 Flash: 1M context, video input
+<20261224125931.3.8f5f8a9284aea985@mg-d0.substack.com> | 2026-12-24 | The Business Engineer | Academy-rabatt (reklam, överhoppat)
