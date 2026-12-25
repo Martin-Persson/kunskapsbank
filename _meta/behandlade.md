@@ -105,3 +105,7 @@ En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 <010001a2a87f57ef-5701208c-2c2e-4bb9-8d1e-2a8acbba47e0-000000@email.amazonses.com> | 2026-12-24 | TLDR AI | OpenAI sound gen, Animating Worlds, taming reward seeking
 <010f01a2a8d409d6-51211392-c913-4094-8937-94df6f24bfce-000000@us-east-2.amazonses.com> | 2026-12-24 | AlphaSignal | Kimi K3.2 Flash: 1M context, video input
 <20261224125931.3.8f5f8a9284aea985@mg-d0.substack.com> | 2026-12-24 | The Business Engineer | Academy-rabatt (reklam, överhoppat)
+<010f01a2adcbea5c-d2888101-6494-482e-9cdf-e732e4188c98-000000@us-east-2.amazonses.com> | 2026-12-25 | AlphaSignal | OpenAI GPT-Ada, Anthropic Claude messaging, GitHub Spec Kit
+<010001a2ad968f2e-f91271ac-420c-4b87-90c2-6fc90990a36f-000000@email.amazonses.com> | 2026-12-25 | TLDR AI | Grok 1.8 details, Anthropic bio collabs, Pangram 4.2
+<20261225115930.3.8952dc7ea8d7929b@mg-d0.substack.com> | 2026-12-25 | The Business Engineer | Academy-rabatt (reklam, överhoppat)
+<20261225151618.3.e559eccd95997d44@mg-d0.substack.com> | 2026-12-25 | Engineering Leadership (Inkorg) | Julrabatt på betalprenumeration (reklam, överhoppat)

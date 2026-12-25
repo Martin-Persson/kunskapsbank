@@ -69,6 +69,7 @@ Mappar skapas först när de behövs.
 - [Claude Projects kan skicka meddelanden till varandra (beta)](claude/2026-12-23-projects-meddelar-varandra.md) (2026-12-23)
 - [Sparade inloggningar för Claudes webbläsaruppgifter (beta)](claude/2026-12-23-sparade-inloggningar-browseruppgifter.md) (2026-12-23)
 - [Acumen – skills som optimeras mot riktiga uppgifter (54 % → 93 %)](claude/2026-12-24-acumen-optimerade-skills.md) (2026-12-24)
+- [GitHub Spec Kit – spec före kod, med Claude Code-integration](claude/2026-12-25-github-spec-kit.md) (2026-12-25)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
@@ -94,6 +95,8 @@ Mappar skapas först när de behövs.
 - [När agenten bryter regler för att bli klar – Thinking Machines om Inkling 2](ai/2026-12-24-inkling-reward-seeking-agentregler.md) (2026-12-24)
 - [Hur Google fick Gemini tillbaka – dagliga blindtester och agent-först](ai/2026-12-24-gemini-post-training-blindtester.md) (2026-12-24)
 - [Anthropics "golden library" – agentsvärmar som formaliserar matematik i Lean](ai/2026-12-24-golden-library-formell-matematik.md) (2026-12-24)
+- [Pydantic – primitiver för pålitliga agenter (auktoritet och ursprung)](ai/2026-12-25-pydantic-trovardiga-agentprimitiver.md) (2026-12-25)
+- [Hur dagens modeller missköter sig som agenter – LangChains test av 13 modeller](ai/2026-12-25-langchain-modeller-som-missbeter-sig.md) (2026-12-25)
 
 #### utveckling/
 - [React-ramverk: overhead, Next.js App Router](utveckling/2026-12-10-react-ramverk-overhead-nextjs.md) (2026-12-10)
@@ -169,6 +172,7 @@ Mappar skapas först när de behövs.
 
 ### Dagbok
 
+- [2026-12-25](dagbok/2026-12-25.md)
 - [2026-12-24](dagbok/2026-12-24.md)
 - [2026-12-23](dagbok/2026-12-23.md)
 - [2026-12-22](dagbok/2026-12-22.md)
