@@ -17,6 +17,25 @@ AlphaSignal lyfte det 25 dec som "Top Repo". Senaste release i det som lästes v
 
 Utöver huvudflödet finns två fristående tillägg: **bug** (felsökning med dom: verified/partial/failed) och **assess** (idébedömning med beslut: go/needs-clarification/kill).
 
+> Tillägg 26 dec: metodsidan `spec-driven.md` är nu läst (lagrad kopia från 29 sep, alltså äldre än 1.4.x) – se avsnittet "Metoden". Claude Code-sidan i docs och `docs/reference/integrations.md` gav fortfarande fel.
+
+## Metoden (spec-driven.md)
+
+- **Grundtanken:** specen styr koden, inte tvärtom. Underhåll betyder att ändra specen; buggar fixas i specen eller planen som gav fel kod, och koden genereras om.
+- **Feature-mappar:** `/speckit.specify` tar nästa nummer (001, 002 …), skapar en gren och mappen `specs/<nummer-namn>/`. Exempel: `specs/003-chat-system/` med `spec.md`, `plan.md`, `research.md`, `data-model.md`, `contracts/` (REST/WebSocket), `quickstart.md` och `tasks.md`. Nyare versioner spårar aktiv feature i `.specify/feature.json` och kräver inte git (se ovan).
+- **`/speckit.tasks`** läser `plan.md` (krävs) plus `data-model.md`, `contracts/` och `research.md`, och markerar uppgifter som kan köras parallellt med `[P]`.
+- **`[NEEDS CLARIFICATION: fråga]`:** spec-mallen kräver att varje oklarhet markeras i stället för att gissas ("Don't guess"). Exempel: inloggning utan angiven metod ska markeras, inte antas vara e-post/lösenord. Checklistan kräver att inga sådana markeringar finns kvar före plan.
+- **Specen beskriver VAD och VARFÖR**, aldrig HUR (ingen stack, inga API:er). Kraven ska vara testbara och framgångskriterierna mätbara. Inga "might need"-funktioner.
+- **Constitution** (sidan anger `memory/constitution.md`; i nyare installationer troligen `.specify/memory/constitution.md`, inte bekräftat) med nio artiklar, bl.a.:
+  - III *Test-First* (märkt NON-NEGOTIABLE): inga implementationer innan tester är skrivna, godkända och har setts fallera.
+  - VII *Simplicity*: högst 3 projekt i första implementationen.
+  - VIII *Anti-Abstraction*: använd ramverkets funktioner direkt i stället för att linda in dem.
+  - IX *Integration-First Testing*: hellre riktiga databaser än mockar; kontraktstester före implementation.
+  - IV–VI definieras av varje projekt (t.ex. observability, versionshantering).
+- **"Phase -1"-grindar i planmallen:** Simplicity ("≤3 projekt? ingen framtidssäkring?"), Anti-Abstraction och Integration-First ("kontrakt definierade? kontraktstester skrivna?"). En grind som inte klaras måste motiveras under "Complexity Tracking".
+- **Ordning vid implementation:** `contracts/` först, sedan tester (kontrakt → integration → e2e → unit), sist källkod som får testerna att gå igenom.
+- Detaljer och kodexempel hör inte hemma i `plan.md` utan i en separat `implementation-details/`-fil.
+
 ## Nyckelpunkter
 
 - **Huvudflöde:** constitution (en gång per projekt) → specify → clarify → plan → checklist → tasks → analyze → implement → converge. Kortväg: specify → plan → tasks → implement → converge.
@@ -83,7 +102,8 @@ I Claude Code (namnform enligt docs, kontrollera efter init):
 ## Så kan Martin använda det
 
 - **Jämför med /kort-flödet:** Trello-kortet motsvarar ungefär `specify`, och /kort gör redan plan + implementation. Testa Spec Kit på *ett* större kort i **adon-crm** och jämför: blir planen bättre när `plan.md` och `tasks.md` granskas innan kod skrivs? Behåll i så fall /kort som ingång och låt det anropa `/speckit-plan` och `/speckit-tasks`.
-- **Constitution = CLAUDE.md-regler i skarp form.** Lägg in stacken (Next.js/TypeScript/MongoDB), testkrav och PR-regler där, separat för adon-infotech och adon-crm – blanda inte ihop dem i samma repo.
+- **Constitution = CLAUDE.md-regler i skarp form.** Lägg in stacken (Next.js/TypeScript/MongoDB), testkrav och PR-regler där, separat för adon-infotech och adon-crm – blanda inte ihop dem i samma repo. Artiklarna VIII och IX passar bra: använd Next.js och Mongoose direkt utan egna wrappers, och testa mot en riktig MongoDB (t.ex. mongodb-memory-server eller en testcontainer) i stället för mockar.
+- **`[NEEDS CLARIFICATION]` utan hela Spec Kit:** regeln går att ta in i /kort-flödet direkt – låt Claude Code markera oklarheter i kortets spec och stanna tills de är besvarade, i stället för att gissa.
 - **Bug-tillägget** passar som mall för en egen buggskill: assess → fix → test med en tydlig dom (verified/partial/failed) som kan klistras in i PR-beskrivningen.
 - **Converge i CI:** spara `spec.md`/`tasks.md` i PR:en så att granskaren kan jämföra diffen mot specen – samma idé som "granska mot krav" i [loop engineering](2026-12-21-principer-for-loop-engineering.md).
 - **assess** kan användas innan nya idéer i adon-crm blir kort: go/kill-beslut i `decision.md` i stället för en lös Trello-kommentar.

@@ -116,6 +116,7 @@ Mappar skapas först när de behövs.
 - [Fin flyttade 2 miljoner rader Ember till React](utveckling/2026-12-21-fin-react-i-ember-migrering.md) (2026-12-21)
 - [Bun 1.5 – AOT-kompilering, bun check, lint och fmt](utveckling/2026-12-22-bun-1-5-aot-compile.md) (2026-12-22)
 - [reverse-api-engineer – webbtrafik blir en typad API-klient](utveckling/2026-12-24-reverse-api-engineer.md) (2026-12-24)
+- [Anropa en MCP-server direkt från egen backendkod med fetch](utveckling/2026-12-26-anropa-mcp-server-fran-egen-kod.md) (2026-12-26)
 
 #### testning/
 - [Formella metoder + property-based testing](testning/2026-12-10-formella-metoder-property-based-testing.md) (2026-12-10)
@@ -152,6 +153,7 @@ Mappar skapas först när de behövs.
 - [Anthropics OSS Scanner – första resultaten och patchkvalitet](devops/2026-12-23-anthropic-oss-scanner-resultat.md) (2026-12-23)
 - [OpenAI:s färdiga kodgranskningsagent i Agents API](devops/2026-12-24-openai-code-review-agent.md) (2026-12-24)
 - [Git 2.98 – blame-ignore-revs automatiskt, @{p} och snabbare --follow igen](devops/2026-12-24-git-2-98.md) (2026-12-24)
+- [Sandlådan är agentens behörighetsmodell (Dewan Ahmed)](devops/2026-12-26-sandlador-som-behorighetsmodell.md) (2026-12-26)
 
 #### arbetssatt/
 - [Build trap – Melissa Perri (Refactoring)](arbetssatt/2026-12-11-build-trap-melissa-perri.md) (2026-12-11)
