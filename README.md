@@ -72,6 +72,7 @@ Mappar skapas först när de behövs.
 - [Acumen – skills som optimeras mot riktiga uppgifter (54 % → 93 %)](claude/2026-12-24-acumen-optimerade-skills.md) (2026-12-24)
 - [GitHub Spec Kit – spec före kod, med Claude Code-integration](claude/2026-12-25-github-spec-kit.md) (2026-12-25)
 - [Claude Code changelog vecka 52 (2.1.354–2.1.358) + Claude Platform](claude/2026-12-27-claude-code-changelog.md) (2026-12-27)
+- [Så förändrar AI Anthropics egen forskning – automationsindex och sex ingredienser](claude/2026-12-27-ai-forandrar-ai-forskning-anthropic.md) (2026-12-27)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
@@ -127,6 +128,7 @@ Mappar skapas först när de behövs.
 - [Meta code-proof – kodbevis i Lean](testning/2026-12-15-meta-code-proof-lean.md) (2026-12-15)
 - [Vad händer efter att en agent-PR mergats? – storlek förklarar det mesta](testning/2026-12-18-agent-pr-efter-merge.md) (2026-12-18)
 - [Tio grundbegrepp för AI-evals – rubrics, LLM som domare, RAG](testning/2026-12-22-ai-evals-tio-begrepp.md) (2026-12-22)
+- [Asana migrerade bort från Enzyme på två veckor med fyra parallella agenter](testning/2026-12-27-asana-enzyme-migrering-med-agenter.md) (2026-12-27)
 
 #### systemdesign/
 - [Cloudflare Artifacts – Git för agenter](systemdesign/2026-12-11-cloudflare-artifacts-git-for-agenter.md) (2026-12-11)
@@ -176,6 +178,7 @@ Mappar skapas först när de behövs.
 
 ### Dagbok
 
+- [2026-12-27](dagbok/2026-12-27.md)
 - [2026-12-25](dagbok/2026-12-25.md)
 - [2026-12-24](dagbok/2026-12-24.md)
 - [2026-12-23](dagbok/2026-12-23.md)

@@ -109,3 +109,6 @@ En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 <010001a2ad968f2e-f91271ac-420c-4b87-90c2-6fc90990a36f-000000@email.amazonses.com> | 2026-12-25 | TLDR AI | Grok 1.8 details, Anthropic bio collabs, Pangram 4.2
 <20261225115930.3.8952dc7ea8d7929b@mg-d0.substack.com> | 2026-12-25 | The Business Engineer | Academy-rabatt (reklam, överhoppat)
 <20261225151618.3.e559eccd95997d44@mg-d0.substack.com> | 2026-12-25 | Engineering Leadership (Inkorg) | Julrabatt på betalprenumeration (reklam, överhoppat)
+<20261226125931.3.452c3cf6fa326395@mg-d1.substack.com> | 2026-12-26 | The Business Engineer | The AI Capital Map (AI-finansiering, överhoppat)
+<20261226140619.3.915c00a6e61879bc.hxma6hqq@mg1.substack.com> | 2026-12-26 | Refactoring | Presentkortserbjudande (överhoppat)
+<20261227125930.3.fde91abca99c40f8@mg-d0.substack.com> | 2026-12-27 | The Business Engineer | The AI World in 2027 (Anthropic-studien, Asana Enzyme)
