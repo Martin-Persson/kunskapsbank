@@ -29,6 +29,7 @@ Mappar skapas först när de behövs.
 
 ### Veckosammanfattningar
 
+- [Vecka 52 (21–27 dec 2026)](veckor/2026-W52.md)
 - [Vecka 51 (14–20 dec 2026)](veckor/2026-W51.md)
 - [Vecka 50 (7–13 dec 2026)](veckor/2026-W50.md)
 
@@ -70,6 +71,7 @@ Mappar skapas först när de behövs.
 - [Sparade inloggningar för Claudes webbläsaruppgifter (beta)](claude/2026-12-23-sparade-inloggningar-browseruppgifter.md) (2026-12-23)
 - [Acumen – skills som optimeras mot riktiga uppgifter (54 % → 93 %)](claude/2026-12-24-acumen-optimerade-skills.md) (2026-12-24)
 - [GitHub Spec Kit – spec före kod, med Claude Code-integration](claude/2026-12-25-github-spec-kit.md) (2026-12-25)
+- [Claude Code changelog vecka 52 (2.1.354–2.1.358) + Claude Platform](claude/2026-12-27-claude-code-changelog.md) (2026-12-27)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
