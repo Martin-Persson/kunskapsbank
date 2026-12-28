@@ -73,6 +73,7 @@ Mappar skapas först när de behövs.
 - [GitHub Spec Kit – spec före kod, med Claude Code-integration](claude/2026-12-25-github-spec-kit.md) (2026-12-25)
 - [Claude Code changelog vecka 52 (2.1.354–2.1.358) + Claude Platform](claude/2026-12-27-claude-code-changelog.md) (2026-12-27)
 - [Så förändrar AI Anthropics egen forskning – automationsindex och sex ingredienser](claude/2026-12-27-ai-forandrar-ai-forskning-anthropic.md) (2026-12-27)
+- [Claudes plugin-katalog och marknadsplatser – installera, dela i teamet, publicera](claude/2026-12-28-claude-plugins-marknadsplats.md) (2026-12-28)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
@@ -100,6 +101,8 @@ Mappar skapas först när de behövs.
 - [Anthropics "golden library" – agentsvärmar som formaliserar matematik i Lean](ai/2026-12-24-golden-library-formell-matematik.md) (2026-12-24)
 - [Pydantic – primitiver för pålitliga agenter (auktoritet och ursprung)](ai/2026-12-25-pydantic-trovardiga-agentprimitiver.md) (2026-12-25)
 - [Hur dagens modeller missköter sig som agenter – LangChains test av 13 modeller](ai/2026-12-25-langchain-modeller-som-missbeter-sig.md) (2026-12-25)
+- [Lokala modeller räcker allt oftare – trenivåstacken för 2027](ai/2026-12-28-lokala-modeller-tre-nivaer.md) (2026-12-28)
+- [Memetisk spridning i agentteam – återskapat EIM-1-försök](ai/2026-12-28-memetisk-spridning-agentteam.md) (2026-12-28)
 
 #### utveckling/
 - [React-ramverk: overhead, Next.js App Router](utveckling/2026-12-10-react-ramverk-overhead-nextjs.md) (2026-12-10)
@@ -120,6 +123,7 @@ Mappar skapas först när de behövs.
 - [Bun 1.5 – AOT-kompilering, bun check, lint och fmt](utveckling/2026-12-22-bun-1-5-aot-compile.md) (2026-12-22)
 - [reverse-api-engineer – webbtrafik blir en typad API-klient](utveckling/2026-12-24-reverse-api-engineer.md) (2026-12-24)
 - [Anropa en MCP-server direkt från egen backendkod med fetch](utveckling/2026-12-26-anropa-mcp-server-fran-egen-kod.md) (2026-12-26)
+- [Vercel AI Gateway Auto Routing – vercel/auto väljer modell per anrop](utveckling/2026-12-28-vercel-ai-gateway-auto-routing.md) (2026-12-28)
 
 #### testning/
 - [Formella metoder + property-based testing](testning/2026-12-10-formella-metoder-property-based-testing.md) (2026-12-10)
@@ -178,6 +182,7 @@ Mappar skapas först när de behövs.
 
 ### Dagbok
 
+- [2026-12-28](dagbok/2026-12-28.md)
 - [2026-12-27](dagbok/2026-12-27.md)
 - [2026-12-25](dagbok/2026-12-25.md)
 - [2026-12-24](dagbok/2026-12-24.md)

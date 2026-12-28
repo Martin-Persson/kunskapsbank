@@ -112,3 +112,9 @@ En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 <20261226125931.3.452c3cf6fa326395@mg-d1.substack.com> | 2026-12-26 | The Business Engineer | The AI Capital Map (AI-finansiering, överhoppat)
 <20261226140619.3.915c00a6e61879bc.hxma6hqq@mg1.substack.com> | 2026-12-26 | Refactoring | Presentkortserbjudande (överhoppat)
 <20261227125930.3.fde91abca99c40f8@mg-d0.substack.com> | 2026-12-27 | The Business Engineer | The AI World in 2027 (Anthropic-studien, Asana Enzyme)
+<010001a2bd010188-c8fa3734-59c0-4498-94c9-6a719971a21c-000000@email.amazonses.com> | 2026-12-28 | TLDR AI | Elon tweets Grok secrets, SSI preps launch, Opus 5.6 overcaution
+<010f01a2bcd6adc0-d29d9c6e-6138-48a6-8cf3-4f22ff84bea9-000000@us-east-2.amazonses.com> | 2026-12-28 | AlphaSignal | Google Antigravity deploys full-stack apps to Cloud Run via chat
+<010f01a2b86b0ed1-72c9141c-b0b7-4a31-89f6-be51b1d16460-000000@us-east-2.amazonses.com> | 2026-12-27 | AlphaSignal | Why 2027 can be the breakout year for local AI
+<atgWBgNjSECPsyvwCeHUwA@geopod-ismtpd-81> | 2026-12-28 | Forward Future | Jensen Huang's Next AI Bet
+<20261228110206.3.5f9660f867b8b69f@mg1.substack.com> | 2026-12-28 | Refactoring (Monday Ideas) | Speed, identity, and weekly readings!
+<20261228125929.3.8ef36fcf97b41849@mg2.substack.com> | 2026-12-28 | The Business Engineer | Ten Theses for the AI Supercycle in 2027 (affärsinnehåll, överhoppat)
