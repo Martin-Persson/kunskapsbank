@@ -74,6 +74,7 @@ Mappar skapas först när de behövs.
 - [Claude Code changelog vecka 52 (2.1.354–2.1.358) + Claude Platform](claude/2026-12-27-claude-code-changelog.md) (2026-12-27)
 - [Så förändrar AI Anthropics egen forskning – automationsindex och sex ingredienser](claude/2026-12-27-ai-forandrar-ai-forskning-anthropic.md) (2026-12-27)
 - [Claudes plugin-katalog och marknadsplatser – installera, dela i teamet, publicera](claude/2026-12-28-claude-plugins-marknadsplats.md) (2026-12-28)
+- [Claude Desktops dolda enhetsskanner (Umber Finch) – vad den samlade in och hur man kontrollerar](claude/2026-12-29-claude-desktop-dold-enhetsskanner.md) (2026-12-29)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
@@ -103,6 +104,7 @@ Mappar skapas först när de behövs.
 - [Hur dagens modeller missköter sig som agenter – LangChains test av 13 modeller](ai/2026-12-25-langchain-modeller-som-missbeter-sig.md) (2026-12-25)
 - [Lokala modeller räcker allt oftare – trenivåstacken för 2027](ai/2026-12-28-lokala-modeller-tre-nivaer.md) (2026-12-28)
 - [Memetisk spridning i agentteam – återskapat EIM-1-försök](ai/2026-12-28-memetisk-spridning-agentteam.md) (2026-12-28)
+- [Learner-1 – en separat modell som "drömmer" och städar agentens minne](ai/2026-12-29-learner-1-dreaming-agentminne.md) (2026-12-29)
 
 #### utveckling/
 - [React-ramverk: overhead, Next.js App Router](utveckling/2026-12-10-react-ramverk-overhead-nextjs.md) (2026-12-10)
@@ -162,6 +164,7 @@ Mappar skapas först när de behövs.
 - [OpenAI:s färdiga kodgranskningsagent i Agents API](devops/2026-12-24-openai-code-review-agent.md) (2026-12-24)
 - [Git 2.98 – blame-ignore-revs automatiskt, @{p} och snabbare --follow igen](devops/2026-12-24-git-2-98.md) (2026-12-24)
 - [Sandlådan är agentens behörighetsmodell (Dewan Ahmed)](devops/2026-12-26-sandlador-som-behorighetsmodell.md) (2026-12-26)
+- [Intrång i Mistrals Vibe-sandlådor – vad molnagenters arbetsytor kan läcka](devops/2026-12-29-mistral-vibe-sandlador-intrang.md) (2026-12-29)
 
 #### arbetssatt/
 - [Build trap – Melissa Perri (Refactoring)](arbetssatt/2026-12-11-build-trap-melissa-perri.md) (2026-12-11)
@@ -179,9 +182,11 @@ Mappar skapas först när de behövs.
 - [Tolaria – tät loop med agenten vs kanban (Refactoring)](arbetssatt/2026-12-23-tolaria-tat-loop-vs-kanban.md) (2026-12-23)
 - [Det okända produktivitetstaket (James Stanier)](arbetssatt/2026-12-23-stanier-okant-produktivitetstak.md) (2026-12-23)
 - [Hålla ihop projekt när flera agenter jobbar – status, beslut och överlämning i repot](arbetssatt/2026-12-25-halla-ihop-projekt-med-flera-agenter.md) (2026-12-25)
+- [Stanier om 2026 – bygg kapacitet i stället för att jaga output](arbetssatt/2026-12-29-stanier-arsoversikt-kapacitet-fore-output.md) (2026-12-29)
 
 ### Dagbok
 
+- [2026-12-29](dagbok/2026-12-29.md)
 - [2026-12-28](dagbok/2026-12-28.md)
 - [2026-12-27](dagbok/2026-12-27.md)
 - [2026-12-25](dagbok/2026-12-25.md)

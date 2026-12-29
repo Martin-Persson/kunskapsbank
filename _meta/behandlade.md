@@ -118,3 +118,9 @@ En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 <atgWBgNjSECPsyvwCeHUwA@geopod-ismtpd-81> | 2026-12-28 | Forward Future | Jensen Huang's Next AI Bet
 <20261228110206.3.5f9660f867b8b69f@mg1.substack.com> | 2026-12-28 | Refactoring (Monday Ideas) | Speed, identity, and weekly readings!
 <20261228125929.3.8ef36fcf97b41849@mg2.substack.com> | 2026-12-28 | The Business Engineer | Ten Theses for the AI Supercycle in 2027 (affärsinnehåll, överhoppat)
+<010001a2c227335b-7c583c63-14cc-4df9-9d52-c5fae9d4e58e-000000@email.amazonses.com> | 2026-12-29 | TLDR AI | DeepSeek dev reflections, Opus 5.6 troubles, Learner 1
+<010f01a2c264c834-12bf5070-7a58-417a-85d4-d3c5273054c7-000000@us-east-2.amazonses.com> | 2026-12-29 | AlphaSignal | OpenAI Codex Cloud: iOS app previews
+<W6wiuJmmQPiJfsH0wYReZA@geopod-ismtpd-78> | 2026-12-29 | Forward Future | Claude Quietly Scanned PCs
+<20261229125930.3.5595aed8297a3c18@mg-d0.substack.com> | 2026-12-29 | The Business Engineer | 2026 in AI Time (betalvägg, överhoppat)
+<20261229113037.3.56b1ead5be6f9e1d@mg-d1.substack.com> | 2026-12-29 | The Engineering Manager | 2026: the year in review
+<20261229141143.3.50784830a21cd5e0@mg2.substack.com> | 2026-12-29 | Engineering Leadership (Inkorg) | 35 % rabatt (reklam, överhoppat)
