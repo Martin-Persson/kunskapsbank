@@ -138,6 +138,7 @@ Mappar skapas först när de behövs.
 - [Vad händer efter att en agent-PR mergats? – storlek förklarar det mesta](testning/2026-12-18-agent-pr-efter-merge.md) (2026-12-18)
 - [Tio grundbegrepp för AI-evals – rubrics, LLM som domare, RAG](testning/2026-12-22-ai-evals-tio-begrepp.md) (2026-12-22)
 - [Asana migrerade bort från Enzyme på två veckor med fyra parallella agenter](testning/2026-12-27-asana-enzyme-migrering-med-agenter.md) (2026-12-27)
+- [AI21 ADR – låt en agent fuska mot bedömaren och en annan täppa till luckorna](testning/2026-12-30-ai21-hitta-reward-hacks-i-graders.md) (2026-12-30)
 
 #### systemdesign/
 - [Cloudflare Artifacts – Git för agenter](systemdesign/2026-12-11-cloudflare-artifacts-git-for-agenter.md) (2026-12-11)
@@ -169,7 +170,7 @@ Mappar skapas först när de behövs.
 - [Git 2.98 – blame-ignore-revs automatiskt, @{p} och snabbare --follow igen](devops/2026-12-24-git-2-98.md) (2026-12-24)
 - [Sandlådan är agentens behörighetsmodell (Dewan Ahmed)](devops/2026-12-26-sandlador-som-behorighetsmodell.md) (2026-12-26)
 - [Intrång i Mistrals Vibe-sandlådor – vad molnagenters arbetsytor kan läcka](devops/2026-12-29-mistral-vibe-sandlador-intrang.md) (2026-12-29)
-- [Egen GitHub-identitet för kodagenter – bot-konto, egen SSH-nyckel och spårbara commits](devops/2026-12-30-egen-git-identitet-for-kodagenter.md) (2026-12-30)
+- [Egen GitHub-identitet för kodagenter – bot-konto, signerade commits och nyckeln utanför containern](devops/2026-12-30-egen-git-identitet-for-kodagenter.md) (2026-12-30)
 
 #### arbetssatt/
 - [Build trap – Melissa Perri (Refactoring)](arbetssatt/2026-12-11-build-trap-melissa-perri.md) (2026-12-11)
