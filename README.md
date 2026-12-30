@@ -75,6 +75,7 @@ Mappar skapas först när de behövs.
 - [Så förändrar AI Anthropics egen forskning – automationsindex och sex ingredienser](claude/2026-12-27-ai-forandrar-ai-forskning-anthropic.md) (2026-12-27)
 - [Claudes plugin-katalog och marknadsplatser – installera, dela i teamet, publicera](claude/2026-12-28-claude-plugins-marknadsplats.md) (2026-12-28)
 - [Claude Desktops dolda enhetsskanner (Umber Finch) – vad den samlade in och hur man kontrollerar](claude/2026-12-29-claude-desktop-dold-enhetsskanner.md) (2026-12-29)
+- [Ogenomskinliga verktyg – ändrad compaction i Claude Code och hur man mäter i stället för att gissa](claude/2026-12-30-compaction-och-ogenomskinliga-modeller.md) (2026-12-30)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
@@ -105,6 +106,8 @@ Mappar skapas först när de behövs.
 - [Lokala modeller räcker allt oftare – trenivåstacken för 2027](ai/2026-12-28-lokala-modeller-tre-nivaer.md) (2026-12-28)
 - [Memetisk spridning i agentteam – återskapat EIM-1-försök](ai/2026-12-28-memetisk-spridning-agentteam.md) (2026-12-28)
 - [Learner-1 – en separat modell som "drömmer" och städar agentens minne](ai/2026-12-29-learner-1-dreaming-agentminne.md) (2026-12-29)
+- [Pass@k och best-of-k – flera billiga försök kan slå en dyr modell](ai/2026-12-30-pass-at-k-best-of-k-kostnad.md) (2026-12-30)
+- [Senior SWE-bench – agenterna löser uppgiften men bara drygt en tredjedel är mergebar](ai/2026-12-30-senior-swe-bench.md) (2026-12-30)
 
 #### utveckling/
 - [React-ramverk: overhead, Next.js App Router](utveckling/2026-12-10-react-ramverk-overhead-nextjs.md) (2026-12-10)
@@ -140,6 +143,7 @@ Mappar skapas först när de behövs.
 - [Cloudflare Artifacts – Git för agenter](systemdesign/2026-12-11-cloudflare-artifacts-git-for-agenter.md) (2026-12-11)
 - [80/20 i systemdesign – heuristiker](systemdesign/2026-12-11-systemdesign-80-20-heuristiker.md) (2026-12-11)
 - [Discord – släpp rätt trafik först vid överlast](systemdesign/2026-12-21-discord-load-shedding.md) (2026-12-21)
+- [API-design från grunden – felformat, paginering, versionering, rate limits och säkerhet](systemdesign/2026-12-30-api-design-grunder.md) (2026-12-30)
 
 #### devops/
 - [Egna linters, auto-fix-bot och auto-merge](devops/2026-12-10-egna-linters-och-auto-merge.md) (2026-12-10)
@@ -165,6 +169,7 @@ Mappar skapas först när de behövs.
 - [Git 2.98 – blame-ignore-revs automatiskt, @{p} och snabbare --follow igen](devops/2026-12-24-git-2-98.md) (2026-12-24)
 - [Sandlådan är agentens behörighetsmodell (Dewan Ahmed)](devops/2026-12-26-sandlador-som-behorighetsmodell.md) (2026-12-26)
 - [Intrång i Mistrals Vibe-sandlådor – vad molnagenters arbetsytor kan läcka](devops/2026-12-29-mistral-vibe-sandlador-intrang.md) (2026-12-29)
+- [Egen GitHub-identitet för kodagenter – bot-konto, egen SSH-nyckel och spårbara commits](devops/2026-12-30-egen-git-identitet-for-kodagenter.md) (2026-12-30)
 
 #### arbetssatt/
 - [Build trap – Melissa Perri (Refactoring)](arbetssatt/2026-12-11-build-trap-melissa-perri.md) (2026-12-11)
@@ -183,9 +188,11 @@ Mappar skapas först när de behövs.
 - [Det okända produktivitetstaket (James Stanier)](arbetssatt/2026-12-23-stanier-okant-produktivitetstak.md) (2026-12-23)
 - [Hålla ihop projekt när flera agenter jobbar – status, beslut och överlämning i repot](arbetssatt/2026-12-25-halla-ihop-projekt-med-flera-agenter.md) (2026-12-25)
 - [Stanier om 2026 – bygg kapacitet i stället för att jaga output](arbetssatt/2026-12-29-stanier-arsoversikt-kapacitet-fore-output.md) (2026-12-29)
+- [Refactoring inför 2027 – sluta läsa koden och bygg sensorer i stället](arbetssatt/2026-12-30-refactoring-sluta-lasa-kod-sensorer.md) (2026-12-30)
 
 ### Dagbok
 
+- [2026-12-30](dagbok/2026-12-30.md)
 - [2026-12-29](dagbok/2026-12-29.md)
 - [2026-12-28](dagbok/2026-12-28.md)
 - [2026-12-27](dagbok/2026-12-27.md)

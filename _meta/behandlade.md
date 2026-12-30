@@ -124,3 +124,9 @@ En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 <20261229125930.3.5595aed8297a3c18@mg-d0.substack.com> | 2026-12-29 | The Business Engineer | 2026 in AI Time (betalvägg, överhoppat)
 <20261229113037.3.56b1ead5be6f9e1d@mg-d1.substack.com> | 2026-12-29 | The Engineering Manager | 2026: the year in review
 <20261229141143.3.50784830a21cd5e0@mg2.substack.com> | 2026-12-29 | Engineering Leadership (Inkorg) | 35 % rabatt (reklam, överhoppat)
+<010001a2c74b0632-fc42df31-6576-4fb4-b08c-de1d863b5a7d-000000@email.amazonses.com> | 2026-12-30 | TLDR AI | Gemini code stolen, pass@k effectiveness, predictions for 2027
+<010f01a2c7995ae0-efa4b96a-3ae5-435e-8951-986902e944a5-000000@us-east-2.amazonses.com> | 2026-12-30 | AlphaSignal | 1X NEO ships autonomous home robot, no remote operator
+<5xb4OsUzRT-CTv6-sOk3Hg@geopod-ismtpd-20> | 2026-12-30 | Forward Future | AI Finds Hidden Heart Risks (överhoppat)
+<20261230130251.3.867b0cb8995b1abf@mg-d0.substack.com> | 2026-12-30 | System Design Newsletter | API Design - A FREE Deep Dive
+<20261230125930.3.c1425fd01ed3b659@mg-d0.substack.com> | 2026-12-30 | The Business Engineer | What Would Stop AI? (makro, överhoppat)
+<20261230110224.3.1b7779124806d7c1@mg1.substack.com> | 2026-12-30 | Refactoring | End of the year reflections
