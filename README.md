@@ -76,6 +76,7 @@ Mappar skapas först när de behövs.
 - [Claudes plugin-katalog och marknadsplatser – installera, dela i teamet, publicera](claude/2026-12-28-claude-plugins-marknadsplats.md) (2026-12-28)
 - [Claude Desktops dolda enhetsskanner (Umber Finch) – vad den samlade in och hur man kontrollerar](claude/2026-12-29-claude-desktop-dold-enhetsskanner.md) (2026-12-29)
 - [Ogenomskinliga verktyg – ändrad compaction i Claude Code och hur man mäter i stället för att gissa](claude/2026-12-30-compaction-och-ogenomskinliga-modeller.md) (2026-12-30)
+- [Googles research-visuals-skill – en skill som hindrar agenten från att överdesigna diagram](claude/2026-12-31-research-visuals-skill-google.md) (2026-12-31)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
@@ -108,6 +109,7 @@ Mappar skapas först när de behövs.
 - [Learner-1 – en separat modell som "drömmer" och städar agentens minne](ai/2026-12-29-learner-1-dreaming-agentminne.md) (2026-12-29)
 - [Pass@k och best-of-k – flera billiga försök kan slå en dyr modell](ai/2026-12-30-pass-at-k-best-of-k-kostnad.md) (2026-12-30)
 - [Senior SWE-bench – agenterna löser uppgiften men bara drygt en tredjedel är mergebar](ai/2026-12-30-senior-swe-bench.md) (2026-12-30)
+- [Anthropic gör säkerhet till högsta prioritet inför 2027](ai/2026-12-31-anthropic-sakerhet-hogsta-prioritet.md) (2026-12-31)
 
 #### utveckling/
 - [React-ramverk: overhead, Next.js App Router](utveckling/2026-12-10-react-ramverk-overhead-nextjs.md) (2026-12-10)
@@ -171,6 +173,7 @@ Mappar skapas först när de behövs.
 - [Sandlådan är agentens behörighetsmodell (Dewan Ahmed)](devops/2026-12-26-sandlador-som-behorighetsmodell.md) (2026-12-26)
 - [Intrång i Mistrals Vibe-sandlådor – vad molnagenters arbetsytor kan läcka](devops/2026-12-29-mistral-vibe-sandlador-intrang.md) (2026-12-29)
 - [Egen GitHub-identitet för kodagenter – bot-konto, signerade commits och nyckeln utanför containern](devops/2026-12-30-egen-git-identitet-for-kodagenter.md) (2026-12-30)
+- [Tio kodagenter i ett repo – det som går sönder är delat tillstånd, inte merge-konflikter](devops/2026-12-31-parallella-kodagenter-delat-tillstand.md) (2026-12-31)
 
 #### arbetssatt/
 - [Build trap – Melissa Perri (Refactoring)](arbetssatt/2026-12-11-build-trap-melissa-perri.md) (2026-12-11)
@@ -193,6 +196,7 @@ Mappar skapas först när de behövs.
 
 ### Dagbok
 
+- [2026-12-31](dagbok/2026-12-31.md)
 - [2026-12-30](dagbok/2026-12-30.md)
 - [2026-12-29](dagbok/2026-12-29.md)
 - [2026-12-28](dagbok/2026-12-28.md)

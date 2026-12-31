@@ -130,3 +130,6 @@ En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 <20261230130251.3.867b0cb8995b1abf@mg-d0.substack.com> | 2026-12-30 | System Design Newsletter | API Design - A FREE Deep Dive
 <20261230125930.3.c1425fd01ed3b659@mg-d0.substack.com> | 2026-12-30 | The Business Engineer | What Would Stop AI? (makro, överhoppat)
 <20261230110224.3.1b7779124806d7c1@mg1.substack.com> | 2026-12-30 | Refactoring | End of the year reflections
+<010001a2cc714b71-265fa7af-a586-4f05-a48a-836e20266c30-000000@email.amazonses.com> | 2026-12-31 | TLDR AI | Grok 5 beta, Anthropic prioritizes security, Qwen-Image-3.5
+<20261231125928.3.8cbc0c8611dc68e1@mg-d1.substack.com> | 2026-12-31 | The Business Engineer | The Enterprise AI Alliances in 2027 (affärsstrategi, överhoppat)
+<20261230174124.3.79c1c37417166bc1@mg-d0.substack.com> | 2026-12-30 | The Business Engineer | Two ways into 2027 (reklam, överhoppat)
