@@ -133,3 +133,6 @@ En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 <010001a2cc714b71-265fa7af-a586-4f05-a48a-836e20266c30-000000@email.amazonses.com> | 2026-12-31 | TLDR AI | Grok 5 beta, Anthropic prioritizes security, Qwen-Image-3.5
 <20261231125928.3.8cbc0c8611dc68e1@mg-d1.substack.com> | 2026-12-31 | The Business Engineer | The Enterprise AI Alliances in 2027 (affärsstrategi, överhoppat)
 <20261230174124.3.79c1c37417166bc1@mg-d0.substack.com> | 2026-12-30 | The Business Engineer | Two ways into 2027 (reklam, överhoppat)
+<010001a2d198d5ac-6047943d-379a-408c-afcf-a503ced98f69-000000@email.amazonses.com> | 2027-01-01 | TLDR AI | Grok 5, ChatGPT uploads code, Neon 2 spotted
+<010f01a2d1bc50c6-5dad6a62-340f-4a03-847d-ac1af2229c3c-000000@us-east-2.amazonses.com> | 2027-01-01 | AlphaSignal | xAI Grok 5 high effort matches max quality
+<20270101125929.3.e020c2041e5ad39a@mg2.substack.com> | 2027-01-01 | The Business Engineer | The Map of AI, 2027 Edition (affärsinnehåll, överhoppat)

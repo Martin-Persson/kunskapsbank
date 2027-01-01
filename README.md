@@ -77,6 +77,8 @@ Mappar skapas först när de behövs.
 - [Claude Desktops dolda enhetsskanner (Umber Finch) – vad den samlade in och hur man kontrollerar](claude/2026-12-29-claude-desktop-dold-enhetsskanner.md) (2026-12-29)
 - [Ogenomskinliga verktyg – ändrad compaction i Claude Code och hur man mäter i stället för att gissa](claude/2026-12-30-compaction-och-ogenomskinliga-modeller.md) (2026-12-30)
 - [Googles research-visuals-skill – en skill som hindrar agenten från att överdesigna diagram](claude/2026-12-31-research-visuals-skill-google.md) (2026-12-31)
+- [Blind granskning först – flera AI-granskare hittar mer när de inte ser varandras fynd](claude/2027-01-01-blind-granskning-flera-agenter.md) (2027-01-01)
+- [OpenCode Browse – MCP-server som låter kodagenter styra din riktiga webbläsare](claude/2027-01-01-opencode-browse-mcp-webblasare.md) (2027-01-01)
 
 #### ai/
 - [Shopifys Rust-omskrivning med agentflotta](ai/2026-12-10-shopify-rust-omskrivning-agentflotta.md) (2026-12-10)
@@ -174,6 +176,7 @@ Mappar skapas först när de behövs.
 - [Intrång i Mistrals Vibe-sandlådor – vad molnagenters arbetsytor kan läcka](devops/2026-12-29-mistral-vibe-sandlador-intrang.md) (2026-12-29)
 - [Egen GitHub-identitet för kodagenter – bot-konto, signerade commits och nyckeln utanför containern](devops/2026-12-30-egen-git-identitet-for-kodagenter.md) (2026-12-30)
 - [Tio kodagenter i ett repo – det som går sönder är delat tillstånd, inte merge-konflikter](devops/2026-12-31-parallella-kodagenter-delat-tillstand.md) (2026-12-31)
+- [ChatGPT Desktop laddade upp lokal kod trots avstängd analys – lärdomar för AI-verktyg i repot](devops/2027-01-01-chatgpt-desktop-laddade-upp-lokal-kod.md) (2027-01-01)
 
 #### arbetssatt/
 - [Build trap – Melissa Perri (Refactoring)](arbetssatt/2026-12-11-build-trap-melissa-perri.md) (2026-12-11)
@@ -196,6 +199,7 @@ Mappar skapas först när de behövs.
 
 ### Dagbok
 
+- [2027-01-01](dagbok/2027-01-01.md)
 - [2026-12-31](dagbok/2026-12-31.md)
 - [2026-12-30](dagbok/2026-12-30.md)
 - [2026-12-29](dagbok/2026-12-29.md)
