@@ -112,6 +112,8 @@ Mappar skapas först när de behövs.
 - [Pass@k och best-of-k – flera billiga försök kan slå en dyr modell](ai/2026-12-30-pass-at-k-best-of-k-kostnad.md) (2026-12-30)
 - [Senior SWE-bench – agenterna löser uppgiften men bara drygt en tredjedel är mergebar](ai/2026-12-30-senior-swe-bench.md) (2026-12-30)
 - [Anthropic gör säkerhet till högsta prioritet inför 2027](ai/2026-12-31-anthropic-sakerhet-hogsta-prioritet.md) (2026-12-31)
+- [Raschka – The State of LLMs 2026: öppna modeller, arkitekturtrender och harness som årets ord](ai/2027-01-02-raschka-state-of-llms-2026.md) (2027-01-02)
+- [Meta RML-Agent – DEC-MEM och REPRISE: döm inte en idé på ett enda misslyckat försök](ai/2027-01-02-meta-rml-agent-dec-mem-reprise.md) (2027-01-02)
 
 #### utveckling/
 - [React-ramverk: overhead, Next.js App Router](utveckling/2026-12-10-react-ramverk-overhead-nextjs.md) (2026-12-10)
@@ -199,6 +201,7 @@ Mappar skapas först när de behövs.
 
 ### Dagbok
 
+- [2027-01-02](dagbok/2027-01-02.md)
 - [2027-01-01](dagbok/2027-01-01.md)
 - [2026-12-31](dagbok/2026-12-31.md)
 - [2026-12-30](dagbok/2026-12-30.md)

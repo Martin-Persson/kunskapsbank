@@ -136,3 +136,5 @@ En rad per behandlat mejl: `internetMessageId | datum | nyhetsbrev | ämnesrad`
 <010001a2d198d5ac-6047943d-379a-408c-afcf-a503ced98f69-000000@email.amazonses.com> | 2027-01-01 | TLDR AI | Grok 5, ChatGPT uploads code, Neon 2 spotted
 <010f01a2d1bc50c6-5dad6a62-340f-4a03-847d-ac1af2229c3c-000000@us-east-2.amazonses.com> | 2027-01-01 | AlphaSignal | xAI Grok 5 high effort matches max quality
 <20270101125929.3.e020c2041e5ad39a@mg2.substack.com> | 2027-01-01 | The Business Engineer | The Map of AI, 2027 Edition (affärsinnehåll, överhoppat)
+<20270102125934.3.1909e26a714fd7bd@mg-d1.substack.com> | 2027-01-02 | The Business Engineer | From Human in the Loop to Human on the Loop (mest säljmejl, idén noterad i dagboken)
+<20270101164356.3.a438bf0c97b71215@mg-d0.substack.com> | 2027-01-01 | Engineering Leadership (Inkorg) | 35 % nyårsrabatt (reklam, överhoppat)
